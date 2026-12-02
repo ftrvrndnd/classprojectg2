@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Car, Two Lives – Workshop · Group 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0B1540;overflow:hidden}
+#stage{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;display:block;opacity:0;visibility:hidden;transition:opacity .4s ease}
+#stage>section.on{opacity:1;visibility:visible}
+section p,section h1,section h2,section h3,section ul{margin:0}
+aside{display:none}
+:root{--blue:#1E3BB0;--navy:#142A82;--ink:#0F1F5C;--lime:#C9D66B;--lav:#A99CEB;--cream:#EEF0D4;--soft:#C7CBEA}
+section{padding:128px;background:var(--blue);color:var(--cream);font-family:'DM Mono','Courier New',monospace;font-size:28px;line-height:1.4}
+section.alt{background:var(--navy)}
+section.lime{background:var(--lime);color:var(--ink)}
+section.foot{padding:128px 128px 160px}
+h1,h2,h3{font-family:'Rubik Dirt',Impact,sans-serif;font-weight:400;color:var(--lime);text-transform:uppercase;margin:0;line-height:1}
+section.lime h1,section.lime h2,section.lime h3{color:var(--ink)}
+h1{font-size:180px;line-height:.92}
+h2{font-size:96px}
+h3{font-size:40px;line-height:1.05}
+p{margin:0}
+.kicker{font-family:'Rubik Dirt',Impact,sans-serif;font-size:36px;color:var(--lime);text-transform:uppercase}
+section.lime .kicker{color:var(--ink)}
+.lede{font-size:32px;line-height:1.4;color:var(--cream)}
+section.lime .lede{color:var(--ink)}
+.small{font-size:24px;line-height:1.4;color:var(--cream)}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--soft)}
+section.lime .source{color:var(--ink)}
+.stack{display:flex;flex-direction:column;gap:40px}
+.row{display:flex;gap:40px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.card{border:3px solid var(--lime);border-radius:28px;padding:28px 32px;display:flex;flex-direction:column;gap:12px}
+.card.fill{background:var(--navy);border-color:var(--navy)}
+section.alt .card.fill{background:var(--blue);border-color:var(--blue)}
+.card.lav{border-color:var(--lav)}
+.card p{font-size:26px;line-height:1.38}
+.num{font-family:'Rubik Dirt',Impact,sans-serif;font-size:88px;color:var(--lime);line-height:1}
+section.lime .num{color:var(--ink)}
+.tag{font-size:24px;color:var(--lime);font-weight:500}
+.pill{display:inline-block;font-size:24px;padding:6px 18px;border-radius:999px;border:2px solid var(--lime);color:var(--lime)}
+.pain{font-size:24px;line-height:1.36;color:var(--soft)}
+.gain{font-size:26px;line-height:1.36;color:var(--cream)}
+.lbl{font-size:24px;font-weight:500;color:var(--lime)}
+.ico{display:flex;align-items:center;gap:20px}
+.big{font-family:'Rubik Dirt',Impact,sans-serif;font-size:72px;line-height:1.05;text-transform:uppercase;color:var(--ink)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes pop{from{opacity:0;transform:rotate(-20deg) scale(.6)}}
+.rise{animation:rise 600ms ease-out both;animation-delay:calc(var(--i,0) * 120ms)}
+.pop{animation:pop 700ms ease-out both;animation-delay:300ms}
+.card p.num{font-family:'Rubik Dirt',Impact,sans-serif;font-size:64px;line-height:1;color:var(--lime)}
+
+.tag{font-size:24px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--lime);border-radius:999px;padding:2px 14px;align-self:flex-start;text-transform:uppercase}.tag.arc{background:var(--lav)}.tag.rad{background:var(--cream)}
+
+.src p{font-size:24px;line-height:1.3;margin:0}.src a{color:var(--cream);text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:2px;text-underline-offset:5px}.src a:hover{color:var(--lime)}
+
+/* workshop deck */
+section.tight{padding:80px 96px}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.card .num{font-family:'Rubik Dirt',Impact,sans-serif;font-size:64px;line-height:1;color:var(--lime)}
+.card .lbl{font-size:24px;font-weight:500;color:var(--lime)}
+.card .txt{font-size:24px;line-height:1.36;color:var(--cream)}
+.band{background:var(--lime);color:var(--ink);border-radius:28px;padding:24px 32px;font-size:28px;line-height:1.38}
+.band b{font-weight:500}
+.cols3{display:grid;grid-template-columns:1.05fr 1fr 1.15fr;gap:28px}
+.col{display:flex;flex-direction:column;gap:14px}
+.col h3{font-size:36px}
+.item{font-size:24px;line-height:1.34;color:var(--cream)}
+.item b{color:var(--lime);font-weight:500}
+.statement{font-family:'DM Mono','Courier New',monospace;font-size:34px;line-height:1.42;color:var(--ink)}
+.statement b{font-weight:500;background:var(--ink);color:var(--lime);padding:0 8px;border-radius:6px}
+.q{font-size:26px;line-height:1.36;color:var(--cream)}
+/* flourishing canvas */
+.fbc{display:grid;gap:8px;grid-template-columns:repeat(7,1fr);grid-template-areas:'bs pa ac vc rl sh ea' 'es pa re vd ch sh nd' 'es pa re gv ch sh nd' 'co co co go bn bn bn'}
+.blk{background:var(--ink);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.blk.env{background:#163C2E}.blk.soc{background:#3A2A6B}.blk.out{background:#4A1F3B}
+.blk .bt{font-size:24px;line-height:1.2;color:var(--soft);font-weight:500}
+.note{font-size:24px;line-height:1.22;color:#2B2610;background:#F4E98C;border-radius:4px;padding:8px 10px;box-shadow:3px 4px 0 rgba(0,0,0,.35)}
+.note.y40{background:#F2A7C3}
+.leg{display:flex;gap:28px;align-items:center;font-size:24px;color:var(--cream)}
+.sw{display:inline-block;width:28px;height:28px;border-radius:4px;vertical-align:-5px;margin-right:10px}
+
+/* motion */
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes roll{to{stroke-dashoffset:-76}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes sway{0%,100%{transform:translateX(-14px)}50%{transform:translateX(14px)}}
+@keyframes drawn{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+.bob{animation:bob 1.6s ease-in-out infinite}
+.spin{animation:spin 8s linear infinite;transform-box:fill-box;transform-origin:center}
+.wheel{animation:spin .9s linear infinite;transform-box:fill-box;transform-origin:center}
+.roll{animation:roll 1s linear infinite}
+.beat{animation:beat 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.blink{animation:blink 1.2s ease-in-out infinite}
+.sway{animation:sway 2.4s ease-in-out infinite}
+.drawn{stroke-dasharray:900;animation:drawn 3s ease-out both}
+@media (prefers-reduced-motion:reduce){.bob,.spin,.wheel,.roll,.beat,.blink,.sway,.drawn{animation:none}}
+.ico{position:absolute;top:24px;right:24px;width:84px;height:84px}
+.card.rel{position:relative}
+.more{position:absolute;top:52px;right:128px;font-size:24px;color:var(--ink);background:var(--lav);border-radius:999px;padding:6px 20px;text-decoration:none;white-space:nowrap}
+section.tight .more{top:22px;right:96px}
+section.lime .more{background:var(--ink);color:var(--lime)}
+/* canvas v2 */
+.zones{display:grid;grid-template-columns:1fr 2fr 1fr 2fr;gap:8px}
+.zone{font-size:24px;font-weight:500;border-radius:10px;padding:4px 12px;color:var(--cream)}
+.fbc2{display:grid;gap:8px;grid-template-columns:repeat(6,1fr);grid-template-areas:'bs pa ac vc rl sh' 'es pa re vc ch nd' 'ea gv re vd ch nd' 'co co go go bn bn'}
+.fbc2 .blk{padding:8px 10px;gap:6px}
+.blk.val{background:#5A4A12}
+.note b{font-weight:500}
+.read{font-size:24px;color:var(--soft)}
+.fbc2 .blk.out{flex-direction:row;flex-wrap:wrap;align-content:flex-start}.fbc2 .blk.out .bt{width:100%}
+.fbc2 .blk.out .note{flex:1}
+.fbc2 .note{padding:6px 9px}
+.fbc2 .note{font-family:'DM Sans',Arial,sans-serif;font-size:24px;line-height:1.2;padding:6px 10px}
+.fbc2 .bt{line-height:1.1}
+.cmp{display:grid;grid-template-columns:1.05fr 1.35fr 1.1fr;border-top:3px solid var(--lime)}
+.cmp>p{font-size:24px;line-height:1.3;padding:12px 18px 12px 0;border-bottom:1.5px solid rgba(238,240,212,.25)}
+.cmp>.h{font-weight:500;color:var(--soft);padding-top:10px;padding-bottom:10px}
+.cmp>.need{color:var(--lime);font-weight:500}
+.cmp>.sg{color:var(--cream)}
+.cmp>.sg b{color:var(--lime);font-weight:500}
+.cmp>.alt{color:var(--soft)}
+
+#ui{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:14px;padding:10px;font:14px 'DM Mono',monospace;color:#EEF0D4;opacity:.25;transition:opacity .2s;z-index:5}
+#ui:hover{opacity:1}
+#ui button{background:#142A82;color:#EEF0D4;border:1px solid #A99CEB;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
+#notes{position:fixed;left:0;right:0;bottom:48px;margin:auto;max-width:900px;max-height:60vh;overflow:auto;background:#0F1F5Cee;color:#EEF0D4;font:16px/1.5 'DM Mono',monospace;padding:16px 20px;border-radius:12px;display:none;z-index:6}
+#notes.show{display:block}
+#notes p{margin:0 0 10px}#notes b{color:#C9D66B;font-weight:500}
+</style></head>
+<body>
+<div id="stage">
+<section id="cover" class="foot" data-transition="fade">
+<svg class="pop" style="position:absolute;left:1180px;top:110px;width:260px;height:260px" width="260" height="260" viewBox="0 0 220 220" aria-label="Lime doodle star"><path class="spin" style="animation-duration:14s" d="M110 8 L126 78 L196 40 L148 102 L212 118 L144 134 L178 202 L118 150 L100 214 L88 148 L24 186 L66 128 L6 104 L74 92 L40 26 L98 74 Z" fill="#C9D66B" stroke="#C9D66B" stroke-width="6" stroke-linejoin="round"/></svg>
+<svg style="position:absolute;left:1480px;top:150px;width:330px;height:176px" width="330" height="176" viewBox="0 0 300 160" aria-label="Lavender spiral doodle"><path class="drawn" d="M10 120 C40 150 80 140 80 100 C80 60 40 60 40 90 C40 130 110 130 120 80 C128 40 90 30 92 70 C94 120 170 110 170 60 C170 20 132 24 136 60 C140 100 210 100 214 50 C218 10 180 16 186 50 C192 90 260 90 290 30" fill="none" stroke="#A99CEB" stroke-width="10" stroke-linecap="round"/></svg>
+<svg class="rise" style="position:absolute;left:1060px;top:520px;width:760px;height:330px;--i:3" width="760" height="330" viewBox="0 0 600 260" aria-label="Doodle of an electric car driving on a road">
+<path class="roll" d="M10 246 L590 246" stroke="#EEF0D4" stroke-width="5" stroke-dasharray="22 16" stroke-linecap="round"/>
+<g class="bob"><path d="M40 190 C40 160 60 150 100 146 L190 140 C230 100 280 76 340 76 C400 76 450 100 500 140 C540 146 566 160 568 190 L568 204 L40 204 Z" fill="#C9D66B" stroke="#0F1F5C" stroke-width="6" stroke-linejoin="round"/><path d="M215 138 C250 108 290 92 340 92 C390 92 425 110 460 138 Z" fill="#1E3BB0" stroke="#0F1F5C" stroke-width="5"/><path d="M338 92 L338 138" stroke="#0F1F5C" stroke-width="5"/><rect class="blink" x="530" y="160" width="26" height="12" rx="6" fill="#A99CEB"/><path class="blink" d="M60 120 L20 120 M70 100 L36 100" stroke="#EEF0D4" stroke-width="5" stroke-linecap="round"/></g>
+<circle cx="150" cy="204" r="42" fill="#0F1F5C"/><g class="wheel"><circle cx="150" cy="204" r="16" fill="#EEF0D4"/><path d="M150 168 L150 240 M114 204 L186 204" stroke="#EEF0D4" stroke-width="5"/></g>
+<circle cx="460" cy="204" r="42" fill="#0F1F5C"/><g class="wheel"><circle cx="460" cy="204" r="16" fill="#EEF0D4"/><path d="M460 168 L460 240 M424 204 L496 204" stroke="#EEF0D4" stroke-width="5"/></g>
+</svg>
+<div class="stack" style="width:1000px;gap:32px">
+<h1 class="rise" style="font-size:160px">One car,<br>two lives</h1>
+<p class="kicker rise" style="--i:1">Polestar in Singapore, 2040 · Workshop</p>
+<p class="lede rise" style="--i:2;width:860px">What if a car never became waste? In Singapore, one Polestar carries the people who need it most for ten years, then lives on as batteries, parts and the next Polestar.</p>
+</div>
+<p class="source">Concurrent Product and Business Development II · Halmstad University · Group 2 · December 2026</p>
+<aside><p><b>Time:</b> About 30 seconds.</p><p><b>Say:</b> Hello, we are Group 2. What if a car never became waste? Today a car in Singapore leaves the road after ten years and is exported or scrapped. We propose a Polestar that lives two lives: ten years carrying the people who need it most, and then a second life as batteries, parts and new cars.</p><p><b>Background, if asked:</b> "Two lives" means life during (the ten years on the road) and life after (reuse first, recycle last). We chose 2040 as our horizon and worked backwards from it (backcasting).</p></aside>
+</section>
+
+<section id="whysg" class="alt foot" data-transition="fade">
+<div class="stack" style="gap:20px">
+<h2 class="rise" style="font-size:52px;line-height:1.05">The most expensive place to own a car is the best place to give one a second life</h2>
+<div class="cmp rise" style="--i:2">
+<p class="h">Advantage</p><p class="h">Singapore</p><p class="h">Compared with</p>
+<p class="need">Every car comes back on a known date</p><p class="sg"><b>By law:</b> taxis leave the road at 10 years</p><p class="alt">Norway: cars scrapped at about 19 years, after several owners</p>
+<p class="need">People ride instead of owning</p><p class="sg"><b>620,000</b> rides a day; a COE costs over S$125,000</p><p class="alt">EU: 0.55 cars per person</p>
+<p class="need">Ageing fast, apps are hard</p><p class="sg"><b>29%+</b> aged 65+ by 2040; seniors find ride apps hard</p><p class="alt">Sweden: public färdtjänst already serves them</p>
+<p class="need">Predictable traffic</p><p class="sg"><b>44%</b> congestion, in regular patterns</p><p class="alt">Jakarta: 60% congestion, 125 hours lost a year</p>
+<p class="need">Old cars stay home</p><p class="sg"><b>2026:</b> new law to track deregistered cars</p><p class="alt">Used cars often shipped to poorer countries</p>
+</div>
+<div class="band rise" style="--i:3"><b>Strict rules are the advantage:</b> they guarantee riders, a known end date for every car and a local loop. The catch: a costly COE per car, so start small.</div>
+</div>
+<p class="source">Sources: LTA (2022–2026); SSB; Motorist; Eurostat; UN via Statista; Trafa; TomTom (2025); The Star (2026).</p>
+<aside><p><b>Time:</b> About 1 minute.</p><p><b>Say:</b> Before the model: why Singapore? It is the most expensive place in the world to own a car, and that is exactly why it is the best place to give one a second life. First, every car comes back on a known date: by law, taxis leave the road at ten years. In Norway, cars last about 19 years and pass through several owners. Second, people ride instead of owning: about 620,000 rides a day, because a COE alone costs over 125,000 Singapore dollars. Third, Singapore is ageing fast and seniors find ride apps hard. Fourth, traffic is predictable, so fixed fares are safe to price. Fifth, old cars can no longer simply be exported. So the strict rules are not a barrier; they are the advantage.</p><p><b>Background, if asked:</b> COE = Certificate of Entitlement, the 10-year permit every car needs. Taxis have a fixed 10-year legal lifespan with no renewal; private-hire cars (like Grab) can renew their COE, which is why we register as taxis. Traffic: TomTom 2025 measured 43.9% congestion in Singapore against 59.8% in Jakarta. If asked "why not Europe?": Europe has no fixed end date, so cars come back at unpredictable times.</p></aside>
+</section>
+
+<section id="trends" class="foot" data-transition="fade">
+<div class="stack" style="gap:20px">
+<div class="stack" style="gap:8px">
+<p class="kicker rise">Singapore in 2030 and 2040</p>
+<h2 class="rise" style="--i:1;font-size:56px;line-height:1.05">Older, electric, car-light, and still scrapping every car at year 10</h2>
+</div>
+<div class="cards4">
+<div class="card rel rise" style="--i:2"><svg class="ico" viewBox="0 0 84 84" aria-label="Older person walking with a cane"><g class="bob"><circle cx="38" cy="16" r="9" fill="#EEF0D4"/><path d="M38 26 C30 34 30 46 32 56 L26 78 M33 56 L44 78 M36 34 L52 44" stroke="#EEF0D4" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M54 42 L58 80" stroke="#C9D66B" stroke-width="5" stroke-linecap="round"/></g></svg><p class="num">29%+</p><p class="lbl">An ageing country</p><p class="txt">21.4% of citizens were 65 or older in 2026; the UN expects over 29% of the population by 2040. Many will not drive.</p></div>
+<div class="card rel rise" style="--i:3"><svg class="ico" viewBox="0 0 84 84" aria-label="Charging bolt"><circle cx="42" cy="42" r="36" fill="none" stroke="#C9D66B" stroke-width="5"/><path class="blink" d="M46 12 L26 46 L40 46 L36 72 L58 36 L44 36 Z" fill="#C9D66B"/></svg><p class="num">70%</p><p class="lbl">Electric by law</p><p class="txt">EVs were 70% of new cars in June 2026. All new cars must run on cleaner energy from 2030, and every vehicle by 2040.</p></div>
+<div class="card rel rise" style="--i:4"><svg class="ico" viewBox="0 0 84 84" aria-label="Small car driving"><path d="M4 70 L80 70" stroke="#EEF0D4" stroke-width="3" stroke-dasharray="10 9" class="roll"/><g class="sway"><path d="M14 54 C14 46 20 44 28 43 C34 34 48 32 58 40 C66 42 70 46 70 54 Z" fill="#C9D66B"/><circle cx="28" cy="56" r="7" fill="#0F1F5C"/><circle cx="58" cy="56" r="7" fill="#0F1F5C"/></g></svg><p class="num">620k</p><p class="lbl">Rides, not cars</p><p class="txt">Taxi and ride-hailing trips a day, because a COE alone costs over S$125,000. Driverless rides already run on approved routes.</p></div>
+<div class="card rel rise" style="--i:5"><svg class="ico" viewBox="0 0 84 84" aria-label="Clock counting ten years"><circle cx="42" cy="42" r="36" fill="none" stroke="#A99CEB" stroke-width="5"/><path class="spin" d="M42 42 L42 14" stroke="#EEF0D4" stroke-width="5" stroke-linecap="round" style="transform-origin:42px 42px;transform-box:view-box"/><circle cx="42" cy="42" r="5" fill="#EEF0D4"/></svg><p class="num">10 yrs</p><p class="lbl">Then waste?</p><p class="txt">Most cars leave the road when their 10-year COE ends, and are exported or scrapped. From 2031 the EU requires recycled metals in new batteries.</p></div>
+</div>
+<div class="band rise" style="--i:6"><b>Where Polestar wants to be in 2040:</b> a climate-neutral carmaker that keeps every car’s materials in use, and a mobility company for the people Singapore’s ageing will leave behind.</div>
+</div>
+<p class="source">Sources: Population.gov.sg (2026); UN via Statista; AFMA (2026); LTA (2026); Motorist (Nov 2026); EUR-Lex 2023/1542.</p>
+<aside><p><b>Time:</b> About 1 minute.</p><p><b>Say:</b> Singapore in 2030 and 2040: older, electric, car-light, and still scrapping every car at year 10. Over 29% of the population will be 65 or older by 2040, and many will not drive. Electric is becoming the law: EVs were 70% of new cars in June 2026, all new cars must be cleaner-energy from 2030 and every vehicle by 2040. People already ride instead of owning. But most cars still leave the road at year ten and are exported or scrapped. Where does Polestar want to be in 2040? A climate-neutral carmaker that keeps every car's materials in use, and a mobility company for the people Singapore's ageing will leave behind.</p><p><b>Background, if asked:</b> The link to the case: the Polestar 0 Project aims for a climate-neutral car by 2030; we extend that ambition to the car's whole life. From 2031 the EU requires recycled metals in new batteries, which gives the recycled metals a market.</p></aside>
+</section>
+
+<section id="vision" class="alt" data-transition="fade">
+<div class="stack" style="gap:44px">
+<p class="kicker rise">Our vision for Polestar, 2040</p>
+<div class="row" style="gap:64px;align-items:center">
+<h2 class="rise" style="--i:1;font-size:84px;line-height:1.02;flex:1.2">Every Polestar in Singapore lives two lives, and none ends up exported or landfilled</h2>
+<svg class="pop" width="560" height="440" viewBox="0 0 560 440" aria-label="Loop diagram: life during on the road for ten years, then life after through reuse and recycling, back to a new Polestar">
+<path d="M80 220 C80 80 230 50 300 60 S490 110 490 210 S400 380 280 380 S80 360 80 220" fill="none" stroke="#1E3BB0" stroke-width="36" stroke-linecap="round"/>
+<path d="M80 220 C80 80 230 50 300 60 S490 110 490 210 S400 380 280 380 S80 360 80 220" fill="none" stroke="#C9D66B" stroke-width="4" stroke-dasharray="12 12"/>
+<circle cx="300" cy="60" r="18" fill="#C9D66B"/><circle cx="280" cy="380" r="18" fill="#A99CEB"/><circle cx="80" cy="220" r="18" fill="#EEF0D4"/>
+<text x="300" y="118" fill="#C9D66B" font-size="26" text-anchor="middle" font-family="DM Mono,monospace">10 yrs on the road</text>
+<text x="280" y="340" fill="#A99CEB" font-size="26" text-anchor="middle" font-family="DM Mono,monospace">reuse, then recycle</text>
+<text x="118" y="228" fill="#EEF0D4" font-size="26" font-family="DM Mono,monospace">new car</text>
+<g><path d="M-26 6 C-26 -2 -20 -4 -12 -5 C-6 -14 8 -16 18 -8 C24 -6 28 -2 28 6 Z" fill="#C9D66B" stroke="#0F1F5C" stroke-width="3"/><circle cx="-12" cy="8" r="6" fill="#0F1F5C"/><circle cx="16" cy="8" r="6" fill="#0F1F5C"/>
+<animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M80 220 C80 80 230 50 300 60 S490 110 490 210 S400 380 280 380 S80 360 80 220"/></g>
+</svg>
+</div>
+<div class="grid3">
+<div class="card fill rise" style="--i:2"><h3>Life during</h3><p>Ten years carrying the people who need it most, in Polestar’s own ride company.</p></div>
+<div class="card fill rise" style="--i:3"><h3>Life after</h3><p>Reuse first: batteries become storage, parts go to designers. Recycle last.</p></div>
+<div class="card fill rise" style="--i:4"><h3>The next Polestar</h3><p>Battery metals, steel and aluminium return to Polestar’s next cars.</p></div>
+</div>
+</div>
+<aside><p><b>Time:</b> About 45 seconds.</p><p><b>Say:</b> Our vision: by 2040, every Polestar in Singapore lives two lives, and none ends up exported or landfilled. Life during: ten years carrying the people who need it most, in Polestar's own ride company. Life after: reuse first, so batteries store solar power and parts go to designers, and recycle last. The battery metals, steel and aluminium return to the next Polestar.</p><p><b>Background, if asked:</b> Why not export? Shipping old cars to poorer countries moves the waste and its risks to places with weaker rules (waste colonialism). Why reuse before recycle? Reuse keeps more value and needs less energy than melting materials down.</p></aside>
+</section>
+
+<section id="users" data-transition="fade">
+<div class="stack" style="gap:20px">
+<div class="stack" style="gap:8px">
+<p class="kicker rise">Users and needs</p>
+<h2 class="rise" style="--i:1;font-size:72px">Who we serve and why</h2>
+</div>
+<div class="cards4">
+<div class="card rel rise" style="--i:2"><svg class="ico" viewBox="0 0 84 84" aria-label="Older person walking with a cane"><g class="bob"><circle cx="38" cy="16" r="9" fill="#EEF0D4"/><path d="M38 26 C30 34 30 46 32 56 L26 78 M33 56 L44 78 M36 34 L52 44" stroke="#EEF0D4" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M54 42 L58 80" stroke="#C9D66B" stroke-width="5" stroke-linecap="round"/></g></svg><p class="lbl" style="min-height:70px;padding-right:96px">Main segment</p><h3 style="font-size:34px">Older and disabled riders</h3><p class="txt">Hard to get into normal cars, apps are hard to use, drivers are rushed. Families worry when a parent travels alone. 2 in 10 homes are over 10 minutes’ walk from a train station.</p></div>
+<div class="card rel rise" style="--i:3"><svg class="ico" viewBox="0 0 84 84" aria-label="Briefcase"><g class="bob"><rect x="12" y="28" width="60" height="42" rx="8" fill="#C9D66B"/><path d="M32 28 L32 18 L52 18 L52 28" stroke="#C9D66B" stroke-width="5" fill="none"/><path d="M12 46 L72 46" stroke="#0F1F5C" stroke-width="4"/></g></svg><p class="lbl" style="min-height:70px;padding-right:96px">Second segment</p><h3 style="font-size:34px">Companies and everyday riders</h3><p class="txt">Companies booking rides for staff need emissions data for their reports. Everyday riders face surge prices and uneven quality.</p></div>
+<div class="card rel rise" style="--i:4"><svg class="ico" viewBox="0 0 84 84" aria-label="Steering wheel"><g class="spin" style="animation-duration:4s"><circle cx="42" cy="42" r="32" fill="none" stroke="#C9D66B" stroke-width="7"/><circle cx="42" cy="42" r="8" fill="#C9D66B"/><path d="M42 50 L42 74 M34 40 L12 34 M50 40 L72 34" stroke="#C9D66B" stroke-width="6"/></g></svg><p class="lbl" style="min-height:70px;padding-right:96px">Partners</p><h3 style="font-size:34px">Drivers</h3><p class="txt">A car is too expensive to buy, fixed daily rent hurts on quiet days, and self-driving cars threaten their jobs.</p></div>
+<div class="card rel lav rise" style="--i:5"><svg class="ico" viewBox="0 0 84 84" aria-label="Circular arrows"><g class="spin"><path d="M64 30 A26 26 0 1 0 68 50" fill="none" stroke="#A99CEB" stroke-width="7" stroke-linecap="round"/><path d="M56 26 L68 28 L66 14" fill="none" stroke="#A99CEB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg><p class="lbl" style="min-height:70px;padding-right:96px">The company</p><h3 style="font-size:34px">Polestar and Singapore</h3><p class="txt">Polestar loses money on each car it sells. Singapore exports or scraps its cars at year 10.</p></div>
+</div>
+<div class="band rise" style="--i:6"><b>The challenge:</b> how can one car serve the people who are left out of getting around, and stay valuable after it leaves the road?</div>
+</div>
+<aside><p><b>Time:</b> About 1 minute.</p><p><b>Say:</b> Who do we serve? Our main segment is older and disabled riders and their families. Normal cars are hard to get into, apps are hard to use, drivers are rushed, and 2 in 10 homes are more than a 10-minute walk from a train station. Second, companies and everyday riders, who dislike surge prices and need emissions data. Third, drivers, who cannot afford a car and fear self-driving cars. And Polestar itself, which loses money on each car it sells. Our challenge: how can one car serve the people who are left out, and stay valuable after it leaves the road?</p><p><b>Background, if asked:</b> The ageing data: 21.4% of citizens were 65 or older in 2026. An LTA survey found seniors' most common problem is using ride-hailing apps. Competitors exist: Grab has wheelchair ramp vehicles and, since August 2026, an AI phone line; ComfortDelGro MedCare runs medical transport booked two days ahead. What they lack is Care-certified drivers with a guaranteed minimum income, the same driver each time, a human hotline and a family view.</p></aside>
+</section>
+
+<section id="solution" class="alt" data-transition="fade">
+<div class="stack" style="gap:28px">
+<div class="stack" style="gap:14px">
+<p class="kicker rise">Potential solution</p>
+<h2 class="rise" style="--i:1;font-size:80px">Polestar’s own ride company</h2>
+</div>
+<div class="cols3">
+<div class="col card fill rise" style="--i:2">
+<h3>What we offer</h3>
+<p class="item"><b>Polestar Care:</b> accessible cars based on Geely sister LEVC’s TX Access, trained drivers, phone hotline, family app, hospital contracts.</p>
+<p class="item"><b>Polestar Ride:</b> fixed fares when booked (meter with a fare range when hailed), business accounts, self-driving cars from Zeekr.</p>
+<p class="item"><b>Two lives:</b> every car comes back at year 10 for reuse and recycling.</p>
+</div>
+<div class="col card fill rise" style="--i:3">
+<h3>How we capture value</h3>
+<p class="item">Care and Ride fares, and hospital contracts</p>
+<p class="item">Business accounts</p>
+<p class="item">Used batteries for energy storage</p>
+<p class="item">Parts sold to Singapore designers</p>
+<p class="item">Recycled metals for new Polestars</p>
+<p class="item">Polestar still sells cars alongside</p>
+</div>
+<div class="col card fill rise" style="--i:4">
+<h3>Impact on stakeholders</h3>
+<p class="item"><b>Riders:</b> independent travel; fares slightly above regular rides.</p>
+<p class="item"><b>Drivers:</b> no car to buy; Ride jobs may shrink, so they retrain for Care.</p>
+<p class="item"><b>Government:</b> supports EV, ageing and waste goals.</p>
+<p class="item"><b>Environment:</b> no exported cars; power still mostly from gas.</p>
+<p class="item"><b>Polestar:</b> steady income, own materials; high upfront cost.</p>
+</div>
+</div>
+</div>
+<aside><p><b>Time:</b> About 1.5 minutes.</p><p><b>Say:</b> Our solution: Polestar keeps selling cars and also starts its own licensed taxi company, like Xanh SM in Vietnam. Polestar Care is the core: wheelchair-accessible cars based on LEVC's TX Access, a Geely sister brand, Care-certified drivers who earn a fare share, a Care bonus and a guaranteed minimum, and drive Ride trips when Care is quiet, a phone hotline and hospital contracts. Polestar Ride serves companies and everyday riders: booked trips have a fixed fare, street-hail trips use the meter with an estimated fare range on screen, and later self-driving cars come from Zeekr. Because Polestar owns every car, it takes each one back at year ten. Value comes from fares, contracts, used batteries, parts and recycled metals.</p><p><b>Background, if asked:</b> Fares: Singapore law requires the meter for street-hail trips but allows fixed fares for booked trips. A street-hail licence needs at least 800 taxis, so the 100 to 200 car pilot starts booked-only under a licensed partner. Subsidies: Care can join the Taxi Subsidy Scheme and MOH transport subsidies; they widen access, but the business does not depend on them. Risks: Ride drivers may lose work to self-driving cars, so we retrain them for Care.</p></aside>
+</section>
+
+<section id="fbc30" class="tight" data-transition="fade">
+<div class="stack" style="gap:10px">
+<h2 class="rise" style="font-size:56px">Flourishing Business Canvas <span style="background:#F4E98C;color:var(--ink);padding:0 14px;border-radius:8px">2030 · mid-term</span></h2>
+<p class="read rise" style="--i:1">Read right → left: who needs it, what we create, how we run it, what nature gives. Bottom: money and goal.</p>
+<div class="zones rise" style="--i:2"><p class="zone" style="background:#163C2E">Planet</p><p class="zone" style="background:var(--ink)">How Polestar runs it</p><p class="zone" style="background:#5A4A12">Value</p><p class="zone" style="background:#3A2A6B">People</p></div>
+<div class="fbc2 rise" style="--i:3">
+<div class="blk env" style="grid-area:bs"><p class="bt">Biophysical stocks</p><p class="note">New cars still use mined lithium, nickel and steel; every battery is tracked from day one.</p></div>
+<div class="blk env" style="grid-area:es"><p class="bt">Ecosystem services</p><p class="note">Electric rides clean the city air, but most power still comes from gas.</p></div>
+<div class="blk env" style="grid-area:ea"><p class="bt">Ecosystem actors</p><p class="note">LTA rules, the Green Plan and charging networks shape how we operate.</p></div>
+<div class="blk " style="grid-area:pa"><p class="bt">Partnerships</p><p class="note">A licensed taxi operator, LEVC for accessible cars and Zeekr for self-driving cars.</p></div>
+<div class="blk " style="grid-area:ac"><p class="bt">Activities</p><p class="note">Run Care and Ride, train drivers, take bookings by app and by phone.</p></div>
+<div class="blk " style="grid-area:re"><p class="bt">Resources</p><p class="note">Accessible cars, trained drivers, a 24/7 hotline and charging depots.</p></div>
+<div class="blk " style="grid-area:gv"><p class="bt">Governance</p><p class="note">Polestar owns every car; drivers pay a share of fares, not a fixed daily rent.</p></div>
+<div class="blk val" style="grid-area:vc"><p class="bt">Value created</p><p class="note">Older and disabled people travel on their own, and families stop worrying.</p></div>
+<div class="blk val" style="grid-area:vd"><p class="bt">Value destroyed</p><p class="note">Care fares are above regular rides; TSS and MOH transport subsidies help riders afford them.</p></div>
+<div class="blk soc" style="grid-area:rl"><p class="bt">Relationships</p><p class="note">The same trusted driver, and a real person who answers the phone.</p></div>
+<div class="blk soc" style="grid-area:ch"><p class="bt">Channels</p><p class="note">Own app, phone hotline, hospitals and clinics; Grab and Gojek as extra channels.</p></div>
+<div class="blk soc" style="grid-area:sh"><p class="bt">Stakeholders</p><p class="note">Older and disabled riders, families, drivers, companies and LTA.</p></div>
+<div class="blk soc" style="grid-area:nd"><p class="bt">Needs</p><p class="note">Safe, easy rides for people who cannot drive or use apps.</p></div>
+<div class="blk out" style="grid-area:co"><p class="bt">Costs</p><p class="note">COE, cars, driver training, Care bonuses and guarantees, and charging.</p></div>
+<div class="blk out" style="grid-area:go"><p class="bt">Goal</p><p class="note">A trusted ride company for the people Singapore’s transport leaves behind.</p></div>
+<div class="blk out" style="grid-area:bn"><p class="bt">Benefits</p><p class="note">Fares, hospital contracts and business accounts.</p></div>
+</div>
+</div>
+<aside><p><b>Time:</b> About 1 minute.</p><p><b>Say:</b> This is our Flourishing Business Canvas for 2030, the mid-term. Read it from right to left. People: older and disabled riders who cannot drive or use apps. Value: they travel on their own, but Care fares are higher, so we use existing subsidies. How Polestar runs it: a licensed operator, LEVC and Zeekr, trained drivers, and Polestar owns every car. Planet: cleaner air, but power still comes mostly from gas. Bottom row: the costs are COE, cars, driver fare shares and Care guarantees; the income is fares, hospital contracts and business accounts.</p><p><b>Background, if asked:</b> The Flourishing Business Canvas (Upward and Jones, 2016) adds the environment and society to the usual business model canvas. Yellow = 2030. Each block has one note so the canvas stays readable; the full version with explanations is in our report.</p></aside>
+</section>
+
+<section id="fbc40" class="tight" data-transition="fade">
+<div class="stack" style="gap:10px">
+<h2 class="rise" style="font-size:56px">Flourishing Business Canvas <span style="background:#F2A7C3;color:var(--ink);padding:0 14px;border-radius:8px">2040 · long-term</span></h2>
+<p class="read rise" style="--i:1">Read right → left: who needs it, what we create, how we run it, what nature gives. Bottom: money and goal.</p>
+<div class="zones rise" style="--i:2"><p class="zone" style="background:#163C2E">Planet</p><p class="zone" style="background:var(--ink)">How Polestar runs it</p><p class="zone" style="background:#5A4A12">Value</p><p class="zone" style="background:#3A2A6B">People</p></div>
+<div class="fbc2 rise" style="--i:3">
+<div class="blk env" style="grid-area:bs"><p class="bt">Biophysical stocks</p><p class="note y40">Battery metals, steel and aluminium from old Polestars go into new ones.</p></div>
+<div class="blk env" style="grid-area:es"><p class="bt">Ecosystem services</p><p class="note y40">A cleaner grid with solar and imported green power; no car ends as waste.</p></div>
+<div class="blk env" style="grid-area:ea"><p class="bt">Ecosystem actors</p><p class="note y40">Low-carbon steel mills in Johor and recyclers across the region.</p></div>
+<div class="blk " style="grid-area:pa"><p class="bt">Partnerships</p><p class="note y40">Designers, energy-storage firms and recyclers give every car its life after.</p></div>
+<div class="blk " style="grid-area:ac"><p class="bt">Activities</p><p class="note y40">Take back every car at year 10: reuse first, recycle last.</p></div>
+<div class="blk " style="grid-area:re"><p class="bt">Resources</p><p class="note y40">A take-back and dismantling centre, and data on every part of every car.</p></div>
+<div class="blk " style="grid-area:gv"><p class="bt">Governance</p><p class="note y40">Polestar stays responsible for each car from first ride to last metal; no exports.</p></div>
+<div class="blk val" style="grid-area:vc"><p class="bt">Value created</p><p class="note y40">Old batteries store solar power; parts become furniture and buildings.</p></div>
+<div class="blk val" style="grid-area:vd"><p class="bt">Value destroyed</p><p class="note y40">Self-driving cars cut Ride driver jobs, so we retrain drivers for Care.</p></div>
+<div class="blk soc" style="grid-area:rl"><p class="bt">Relationships</p><p class="note y40">Riders and companies see each car’s impact and join the two-lives story.</p></div>
+<div class="blk soc" style="grid-area:ch"><p class="bt">Channels</p><p class="note y40">Self-driving Ride cars booked in the app; Care keeps a human driver.</p></div>
+<div class="blk soc" style="grid-area:sh"><p class="bt">Stakeholders</p><p class="note y40">Government widens the Taxi Subsidy Scheme to older riders; designers, storage firms and recyclers join in.</p></div>
+<div class="blk soc" style="grid-area:nd"><p class="bt">Needs</p><p class="note y40">Getting around in a super-aged country without creating waste.</p></div>
+<div class="blk out" style="grid-area:co"><p class="bt">Costs</p><p class="note y40">Dismantling, testing used batteries and running self-driving cars.</p></div>
+<div class="blk out" style="grid-area:go"><p class="bt">Goal</p><p class="note y40">Every Polestar in Singapore lives two lives.</p></div>
+<div class="blk out" style="grid-area:bn"><p class="bt">Benefits</p><p class="note y40">Used batteries, parts and recycled metals add income on top of fares.</p></div>
+</div>
+</div>
+<aside><p><b>Time:</b> About 1 minute.</p><p><b>Say:</b> And the same canvas ten years later, in 2040, when the first cars come back. Every car is taken back at year ten: reuse first, recycle last, with designers, storage firms and cleaner steel mills in Johor. Self-driving Ride cars cut driver jobs, so drivers retrain for Care. The government may widen the Taxi Subsidy Scheme to older riders' everyday trips. Our goal: every Polestar in Singapore lives two lives, and income comes from batteries, parts and metals on top of fares.</p><p><b>Background, if asked:</b> Pink = 2040. We name value destroyed honestly (driver jobs), because a flourishing model must show who may lose and how we respond. The Taxi Subsidy Scheme today covers people with disabilities travelling to school, work or training; widening it is already being asked in Parliament.</p></aside>
+</section>
+
+<section id="impact" class="lime" data-transition="fade">
+<div class="stack" style="gap:40px">
+<p class="kicker rise">Impact statement</p>
+<p class="statement rise" style="--i:1"><b>If</b> Polestar runs its own ride fleet in Singapore and takes back every car at year 10, <b>then</b> older and disabled people travel independently (social), no car is exported or landfilled and battery metals return to new Polestars (environmental), and Polestar earns over each car’s whole life instead of losing money on each sale (economic), <b>because</b> a car designed for two lives keeps its value long after it leaves the road.</p>
+<div class="card fill rise" style="--i:2;border-color:var(--ink);background:var(--ink)">
+<h3 style="color:var(--lime)">Your turn: help us model the future</h3>
+<p class="q">1. What else should Polestar Care offer older and disabled riders?</p>
+<p class="q">2. Which partners are we missing for the life after?</p>
+<p class="q">3. Is year 10 the right moment to take a car back?</p>
+</div>
+<svg width="1664" height="110" viewBox="0 0 1664 110" aria-label="A Polestar driving along a road" style="margin-top:-8px">
+<path class="roll" d="M0 96 L1664 96" stroke="#0F1F5C" stroke-width="5" stroke-dasharray="40 36"/>
+<g><g class="bob"><path d="M0 70 C0 56 10 52 24 51 C36 34 62 30 82 46 C96 48 104 56 104 70 Z" fill="#1E3BB0" stroke="#0F1F5C" stroke-width="4"/><circle class="wheel" cx="26" cy="74" r="12" fill="#0F1F5C" stroke="#EEF0D4" stroke-width="3" stroke-dasharray="6 6"/><circle class="wheel" cx="80" cy="74" r="12" fill="#0F1F5C" stroke="#EEF0D4" stroke-width="3" stroke-dasharray="6 6"/></g>
+<animateTransform attributeName="transform" type="translate" from="-120 0" to="1680 0" dur="12s" repeatCount="indefinite"/></g>
+</svg>
+</div>
+<aside><p><b>Time:</b> About 1 minute, then the workshop questions.</p><p><b>Say:</b> Our impact statement: if Polestar runs its own ride fleet in Singapore and takes back every car at year ten, then older and disabled people travel independently, no car is exported or landfilled, and Polestar earns over each car's whole life, because a car designed for two lives keeps its value long after it leaves the road. Now we need your help to model the future: what else should Polestar Care offer, which partners are we missing for the life after, and is year ten the right moment to take a car back?</p><p><b>Background, if asked:</b> Hand the questions to the room and write their answers on post-its: this is the co-creation part of the workshop and becomes data for our report. If time is short, ask only question 1.</p></aside>
+</section>
+
+</div>
+<div id="notes"></div>
+<div id="ui"><button id="prev" aria-label="Previous slide">←</button><span id="count"></span><button id="next" aria-label="Next slide">→</button><button id="nb">Notes (N)</button><button id="fs">Fullscreen (F)</button></div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('#stage>section')),i=0,stage=document.getElementById('stage'),notes=document.getElementById('notes');
+function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='translate(-50%,-50%) scale('+k+')';}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach(function(s,j){s.classList.toggle('on',j===i)});
+ document.getElementById('count').textContent=(i+1)+' / '+S.length;var a=S[i].querySelector('aside');notes.innerHTML=a?a.innerHTML:'';
+ try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',function(e){var k=e.key;
+ if(k==='ArrowRight'||k===' '||k==='PageDown')show(i+1);else if(k==='ArrowLeft'||k==='PageUp')show(i-1);
+ else if(k==='Home')show(0);else if(k==='End')show(S.length-1);else if(k==='n'||k==='N')notes.classList.toggle('show');
+ else if(k==='f'||k==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();}});
+document.getElementById('prev').onclick=function(){show(i-1)};document.getElementById('next').onclick=function(){show(i+1)};
+document.getElementById('nb').onclick=function(){notes.classList.toggle('show')};
+document.getElementById('fs').onclick=function(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()};
+var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null});
+var h=parseInt(location.hash.slice(1),10);show(h?h-1:0);
+addEventListener('hashchange',function(){var n=parseInt(location.hash.slice(1),10);if(n&&n-1!==i)show(n-1)});
+})();
+</script>
+</body></html>
