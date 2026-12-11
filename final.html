@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ride with Care: opening</title>
+<meta name="claude:search" content="A two-screen animated opening for a presentation about a care ride service. The first screen asks who will drive our parents when they can no longer drive; the second shows a team of characters walking to a care car and a ride car. Flat illustrations in daytime sky blue, sunny yellow and leaf green, ending with the name Ride with Care above the car, with next, back and replay buttons.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, human, a little playful. IDEA a picture-book street scene. PICTURE flat characters walking to the Care and Ride cars.
+   COLOUR espresso, bronze, sage, cream. TYPE Space Grotesk + Inter. LAYOUT two full-screen scenes in a sideways snap scroller. */
+:root{color-scheme:light;--navy:#1B1B2F;--bronze:#3D4FC1;--sage:#3D4FC1;--cream:#FBF8EC;--paper:#FFFDF4;--soft:#3A3A55}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--cream);color:var(--navy);font:17px/1.5 Inter,Arial,sans-serif;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.deck{display:flex;height:100vh;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.scene{flex:0 0 100%;height:100vh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,6vw,96px);position:relative;overflow:hidden}
+</style></head><body>
+<main class="deck" id="deck">
+<style>
+.hook{background:#8ED1F2;color:#1B1B2F}
+.hook .q{font:700 clamp(32px,5.4vw,88px)/1.05 'Space Grotesk',Arial,sans-serif;margin:0;max-width:21ch;text-wrap:balance}
+.hook .q span{background:#F6EB4F;color:#1B1B2F;padding:0 .18em;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hook .sub{font-size:clamp(17px,1.9vw,32px);max-width:36ch;margin:clamp(18px,3vw,44px) 0 0}
+.hook-art{position:absolute;right:clamp(8px,3vw,64px);bottom:clamp(60px,9vh,110px);width:clamp(220px,40vw,700px);height:auto}
+.hook-art .rays{transform-box:view-box;animation:spin 40s linear infinite}
+.play .old{animation:rise .7s ease-out both}.play .o2{animation-delay:.15s}.play .o3{animation-delay:.3s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.play .q{animation:rise .8s ease-out both}.play .sub{animation:rise .8s .4s ease-out both}.play .hook-art{animation:fade .6s .5s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+</style>
+<section class="scene hook" id="hook" aria-label="Hook">
+<p class="q">Your parents drove you everywhere. <span>Who will drive them 15 years from now?</span></p>
+<p class="sub">Growing old should not mean staying home. Your parents deserve to keep going out: lunch with friends, a game of mahjong, the supermarket and the people they love, on&nbsp;their&nbsp;own.</p>
+<svg class="hook-art" viewBox="0 0 780 580" role="img" aria-label="Three older people under a blazing Singapore sun, in front of HDB blocks, Marina Bay Sands and the Supertrees: a woman and a man with walking sticks, and a woman with a walker.">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset=".6" stop-color="#F6EB4F" stop-opacity=".35"/><stop offset="1" stop-color="#F6EB4F" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(600 165)"><circle r="120" fill="url(#glow)"/><g class="rays"><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(0)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(30)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(60)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(90)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(120)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(150)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(180)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(210)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(240)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(270)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(300)"/><rect x="-7" y="-150" width="14" height="44" rx="7" fill="#FFA928" transform="rotate(330)"/></g><circle r="74" fill="#FFD23F"/><circle r="74" fill="none" stroke="#FFA928" stroke-width="6"/></g><g class="sky" aria-hidden="true"><rect x="6" y="370" width="64" height="190" fill="#BFE6F8"/><rect x="14" y="386" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="386" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="386" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="386" width="7" height="9" fill="#FFFFFF"/><rect x="14" y="410" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="410" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="410" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="410" width="7" height="9" fill="#FFFFFF"/><rect x="14" y="434" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="434" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="434" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="434" width="7" height="9" fill="#FFFFFF"/><rect x="14" y="458" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="458" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="458" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="458" width="7" height="9" fill="#FFFFFF"/><rect x="14" y="482" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="482" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="482" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="482" width="7" height="9" fill="#FFFFFF"/><rect x="14" y="506" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="506" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="506" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="506" width="7" height="9" fill="#FFFFFF"/><rect x="14" y="530" width="7" height="9" fill="#FFFFFF"/><rect x="28" y="530" width="7" height="9" fill="#FFFFFF"/><rect x="42" y="530" width="7" height="9" fill="#FFFFFF"/><rect x="56" y="530" width="7" height="9" fill="#FFFFFF"/><rect x="62" y="330" width="70" height="230" fill="#BFE6F8"/><rect x="70" y="346" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="346" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="346" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="346" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="370" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="370" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="370" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="370" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="394" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="394" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="394" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="394" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="418" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="418" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="418" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="418" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="442" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="442" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="442" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="442" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="466" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="466" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="466" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="466" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="490" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="490" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="490" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="490" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="514" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="514" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="514" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="514" width="7" height="9" fill="#FFFFFF"/><rect x="70" y="538" width="7" height="9" fill="#FFFFFF"/><rect x="84" y="538" width="7" height="9" fill="#FFFFFF"/><rect x="98" y="538" width="7" height="9" fill="#FFFFFF"/><rect x="112" y="538" width="7" height="9" fill="#FFFFFF"/><rect x="124" y="392" width="54" height="168" fill="#BFE6F8"/><rect x="132" y="408" width="7" height="9" fill="#FFFFFF"/><rect x="146" y="408" width="7" height="9" fill="#FFFFFF"/><rect x="160" y="408" width="7" height="9" fill="#FFFFFF"/><rect x="132" y="432" width="7" height="9" fill="#FFFFFF"/><rect x="146" y="432" width="7" height="9" fill="#FFFFFF"/><rect x="160" y="432" width="7" height="9" fill="#FFFFFF"/><rect x="132" y="456" width="7" height="9" fill="#FFFFFF"/><rect x="146" y="456" width="7" height="9" fill="#FFFFFF"/><rect x="160" y="456" width="7" height="9" fill="#FFFFFF"/><rect x="132" y="480" width="7" height="9" fill="#FFFFFF"/><rect x="146" y="480" width="7" height="9" fill="#FFFFFF"/><rect x="160" y="480" width="7" height="9" fill="#FFFFFF"/><rect x="132" y="504" width="7" height="9" fill="#FFFFFF"/><rect x="146" y="504" width="7" height="9" fill="#FFFFFF"/><rect x="160" y="504" width="7" height="9" fill="#FFFFFF"/><rect x="132" y="528" width="7" height="9" fill="#FFFFFF"/><rect x="146" y="528" width="7" height="9" fill="#FFFFFF"/><rect x="160" y="528" width="7" height="9" fill="#FFFFFF"/><path d="M214 560 L218 342 L250 342 L254 560 Z" fill="#BFE6F8"/><path d="M272 560 L276 342 L308 342 L312 560 Z" fill="#BFE6F8"/><path d="M330 560 L334 342 L366 342 L370 560 Z" fill="#BFE6F8"/><path d="M196 330 L398 330 Q412 330 418 322 L420 340 L196 340 Z" fill="#BFE6F8"/><path d="M464 560 L466 432 L474 432 L476 560 Z" fill="#BFE6F8"/><path d="M433.0 392 L507.0 392 L475 436 L465 436 Z" fill="#BFE6F8"/><path d="M433.0 392 L507.0 392" stroke="#FFFFFF" stroke-width="3" opacity=".7"/><path d="M554 560 L556 400 L564 400 L566 560 Z" fill="#BFE6F8"/><path d="M515.0 360 L605.0 360 L565 404 L555 404 Z" fill="#BFE6F8"/><path d="M515.0 360 L605.0 360" stroke="#FFFFFF" stroke-width="3" opacity=".7"/><path d="M684 560 L686 444 L694 444 L696 560 Z" fill="#BFE6F8"/><path d="M657.0 404 L723.0 404 L695 448 L685 448 Z" fill="#BFE6F8"/><path d="M657.0 404 L723.0 404" stroke="#FFFFFF" stroke-width="3" opacity=".7"/></g><rect x="0" y="560" width="760" height="8" rx="4" fill="#3A9E3E"/><g class="old o1"><rect x="128" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="154" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="124" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="152" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M114 440 L120 332 Q150 318 180 332 L186 440 Z" fill="#EF7B5B"/><rect x="142" y="306" width="16" height="18" fill="#C68E63"/><circle cx="150" cy="288" r="28" fill="#C68E63"/><circle cx="150" cy="254" r="13" fill="#E2DDD3"/><path d="M121 286 Q124 258 150 258 Q176 258 179 286 Q150 270 121 286 Z" fill="#E2DDD3"/><path d="M122 352 L96 410" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/><path d="M94 410 L86 560" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M82 412 L106 408" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M178 352 L190 420" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/></g><g class="old o2"><rect x="308" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="334" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="304" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="332" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M294 440 L300 332 Q330 318 360 332 L366 440 Z" fill="#3A9E3E"/><rect x="322" y="306" width="16" height="18" fill="#E8B58F"/><circle cx="330" cy="288" r="28" fill="#E8B58F"/><path d="M301 284 Q302 254 330 256 Q360 256 359 282 Q344 268 301 284 Z" fill="#E2DDD3"/><path d="M358 352 L390 410" stroke="#E8B58F" stroke-width="14" stroke-linecap="round"/><path d="M392 410 L400 560" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M380 410 Q392 398 404 410" stroke="#1B1B2F" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M302 352 L290 420" stroke="#E8B58F" stroke-width="14" stroke-linecap="round"/><path d="M316 300 Q330 308 344 300" stroke="#E2DDD3" stroke-width="6" fill="none" stroke-linecap="round"/></g><g class="old o3"><rect x="508" y="430" width="18" height="130" rx="8" fill="#7A5230"/><rect x="534" y="430" width="18" height="130" rx="8" fill="#7A5230"/><rect x="504" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="532" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M494 440 L500 332 Q530 318 560 332 L566 440 Z" fill="#B5651D"/><rect x="522" y="306" width="16" height="18" fill="#8A5A3B"/><circle cx="530" cy="288" r="28" fill="#8A5A3B"/><circle cx="530" cy="254" r="13" fill="#E2DDD3"/><path d="M501 286 Q504 258 530 258 Q556 258 559 286 Q530 270 501 286 Z" fill="#E2DDD3"/><path d="M558 352 L600 400" stroke="#8A5A3B" stroke-width="14" stroke-linecap="round"/><path d="M502 352 L570 404" stroke="#8A5A3B" stroke-width="14" stroke-linecap="round"/><g stroke="#1B1B2F" stroke-width="8" stroke-linecap="round" fill="none"><path d="M580 400 L650 400"/><path d="M586 400 L578 554"/><path d="M646 400 L654 554"/><path d="M582 470 L650 470"/></g><circle cx="578" cy="554" r="7" fill="#1B1B2F"/><circle cx="654" cy="554" r="7" fill="#1B1B2F"/></g></svg>
+</section>
+<style>
+.team h2{font:700 clamp(32px,4.4vw,72px)/1.05 'Space Grotesk',Arial,sans-serif;margin:0}
+.team .eyebrow{font-weight:600;color:var(--bronze);margin:0 0 10px;font-size:clamp(14px,1.2vw,20px)}
+.stage{position:relative;margin-top:clamp(20px,5vh,64px);width:100%;max-width:1664px}
+.team-art{width:100%;height:auto;display:block}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.cast{font:600 clamp(16px,1.6vw,26px) Inter,Arial,sans-serif;color:var(--soft);margin:clamp(12px,2vh,24px) 0 0;opacity:0}
+@media(max-width:760px){.hook-art{position:static;display:block;margin-top:20px;width:100%}}
+</style>
+<section class="scene team" id="team" aria-label="Meet our team">
+<p class="eyebrow">Group 2</p>
+<h2>Meet our team</h2>
+<div class="stage"><svg class="team-art" viewBox="0 130 1600 450" role="img" aria-label="One by one, our team gets into the Care car: Joel walks Ashween, who uses a walking stick; Alif rolls up the ramp in his powered wheelchair; Fabiola brings her baby in a pram; Dinda, who is blind, walks with her white cane."><rect x="0" y="560" width="1600" height="8" rx="4" fill="#E3DFCF"/><g id="p1"><rect x="838" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="864" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="834" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="862" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M824 440 L830 332 Q860 318 890 332 L896 440 Z" fill="#3D4FC1"/><rect x="852" y="306" width="16" height="18" fill="#B07A52"/><circle cx="860" cy="288" r="28" fill="#B07A52"/><circle cx="860" cy="254" r="13" fill="#E8E4DC"/><path d="M831 286 Q834 258 860 258 Q886 258 889 286 Q860 270 831 286 Z" fill="#E8E4DC"/><path d="M832 350 L804 410" stroke="#B07A52" stroke-width="14" stroke-linecap="round"/><path d="M802 410 L794 560" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M888 352 L920 380" stroke="#B07A52" stroke-width="14" stroke-linecap="round"/><rect x="928" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="954" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="924" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="952" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M914 440 L920 332 Q950 318 980 332 L986 440 Z" fill="#3A9E3E"/><rect x="942" y="306" width="16" height="18" fill="#F2CBA8"/><circle cx="950" cy="288" r="28" fill="#F2CBA8"/><path d="M921 284 Q922 254 950 256 Q980 256 979 282 Q964 268 921 284 Z" fill="#C9A66B"/><path d="M922 352 L888 382" stroke="#3A9E3E" stroke-width="18" stroke-linecap="round"/><path d="M978 352 L994 420" stroke="#3A9E3E" stroke-width="18" stroke-linecap="round"/><text x="836" y="222" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="30" fill="#1B1B2F">Ashween</text><text x="976" y="222" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="30" fill="#1B1B2F">Joel</text></g><g id="p2">
+<rect x="790" y="490" width="80" height="34" rx="8" fill="#2A2F6E"/>
+<circle cx="810" cy="528" r="24" fill="#1B1B2F"/><circle cx="810" cy="528" r="8" fill="#F6EB4F"/><circle cx="870" cy="538" r="14" fill="#1B1B2F"/>
+<path d="M784 402 L790 482 L874 482" stroke="#1B1B2F" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M796 376 L802 474 L870 474 L870 454 L832 448 L826 376 Q810 364 796 376 Z" fill="#F6EB4F"/>
+<path d="M870 470 L874 522" stroke="#2A2F6E" stroke-width="18" stroke-linecap="round"/>
+<rect x="804" y="346" width="16" height="16" fill="#A8754E"/><circle cx="812" cy="328" r="26" fill="#A8754E"/>
+<path d="M785 326 Q786 296 812 298 Q840 298 838 326 Q824 312 785 326 Z" fill="#12121F"/>
+<rect x="860" y="448" width="22" height="14" rx="4" fill="#12121F"/><path d="M871 448 L871 434" stroke="#12121F" stroke-width="6" stroke-linecap="round"/>
+<path d="M824 402 L868 440" stroke="#A8754E" stroke-width="13" stroke-linecap="round"/><text x="812" y="278" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="30" fill="#1B1B2F">Alif</text>
+</g><g id="p3"><rect x="738" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="764" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="734" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="762" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M724 440 L730 332 Q760 318 790 332 L796 440 Z" fill="#3D4FC1"/><rect x="752" y="306" width="16" height="18" fill="#6B4128"/><circle cx="760" cy="288" r="28" fill="#6B4128"/><path d="M729 280 Q730 240 760 236 Q792 240 791 280 Q760 268 729 280 Z" fill="#3A9E3E"/><circle cx="780" cy="246" r="10" fill="#3A9E3E"/><path d="M788 352 L830 390" stroke="#6B4128" stroke-width="14" stroke-linecap="round"/><path d="M830 390 L850 410" stroke="#1B1B2F" stroke-width="6"/><path d="M840 420 Q840 380 890 380 L930 380 L930 460 L840 460 Z" fill="#3A9E3E"/><path d="M840 420 Q850 372 910 372 L910 420 Z" fill="#3D4FC1"/><circle cx="910" cy="402" r="13" fill="#6B4128"/><path d="M850 460 L860 530 M920 460 L910 530" stroke="#1B1B2F" stroke-width="6"/><circle cx="860" cy="540" r="18" fill="#1B1B2F"/><circle cx="910" cy="540" r="18" fill="#1B1B2F"/><text x="760" y="210" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="30" fill="#1B1B2F">Fabiola</text></g><g id="p4"><rect x="878" y="430" width="18" height="130" rx="8" fill="#7A5230"/><rect x="904" y="430" width="18" height="130" rx="8" fill="#7A5230"/><rect x="874" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="902" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M864 440 L870 332 Q900 318 930 332 L936 440 Z" fill="#F6EB4F"/><rect x="892" y="306" width="16" height="18" fill="#C68E63"/><circle cx="900" cy="288" r="28" fill="#C68E63"/><path d="M870 320 Q864 256 900 256 Q936 256 930 320 L920 320 Q924 278 900 272 Q876 278 880 320 Z" fill="#12121F"/><path d="M872 352 L860 410" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/><path d="M928 352 L956 410" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/><path d="M956 410 L1010 556" stroke="#F4F3EC" stroke-width="7" stroke-linecap="round"/><path d="M1002 536 L1010 556" stroke="#B23A2E" stroke-width="7" stroke-linecap="round"/><rect x="878" y="284" width="44" height="13" rx="6" fill="#12121F"/><text x="900" y="222" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="30" fill="#1B1B2F">Dinda</text></g><g id="car">
+<path d="M1040 480 L890 556 L890 560 L1060 490 Z" fill="#3D4FC1"/>
+<rect x="1000" y="330" width="440" height="170" rx="40" fill="#1B1B2F"/>
+<path d="M1040 330 Q1070 230 1170 228 L1380 228 Q1430 230 1440 310 L1440 330 Z" fill="#1B1B2F"/>
+<rect x="1190" y="248" width="110" height="72" rx="10" fill="#F6EB4F"/><rect x="1312" y="248" width="104" height="72" rx="10" fill="#F6EB4F"/>
+<rect x="1040" y="260" width="130" height="220" rx="8" fill="#2A2F6E"/>
+<circle cx="1090" cy="504" r="46" fill="#12121F"/><circle cx="1090" cy="504" r="20" fill="#3D4FC1"/>
+<circle cx="1360" cy="504" r="46" fill="#12121F"/><circle cx="1360" cy="504" r="20" fill="#3D4FC1"/>
+<rect x="1200" y="380" width="170" height="40" rx="20" fill="#F6EB4F"/><text x="1285" y="408" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="24" fill="#1B1B2F">CARE</text>
+</g><text id="brand" x="1220" y="200" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="58" fill="#1B1B2F" opacity="0">Ride with <tspan fill="#3D4FC1">Care</tspan></text></svg><p class="cast" id="cast">Joel · Ashween · Alif · Fabiola · Dinda</p></div>
+</section>
+<style>
+.need{background:#3D4FC1;color:#FBF8EC;align-items:center;padding:0}
+.s169{position:relative;aspect-ratio:16/9;width:min(100vw,177.78vh);container-type:inline-size;padding:4.5cqw 6cqw 4cqw;display:flex;flex-direction:column;justify-content:center}
+.need .ttl{font:700 4.2cqw/1 'Space Grotesk',Arial,sans-serif;margin:0 0 2.6cqw}
+.need-grid{display:grid;grid-template-columns:1.2fr 1.3fr 1.2fr;gap:2.2cqw;align-items:center}
+.side{padding:0 .4cqw}
+.side h3{font:700 1.35cqw/1.2 Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:0 0 1.8cqw;padding-bottom:.9cqw;border-bottom:.2cqw solid #F6EB4F}
+.side p{font:600 1.8cqw/1.3 Inter,Arial,sans-serif;margin:0}
+.side p+p{margin-top:2.4cqw}
+.side .num{display:block;font:700 3.4cqw/1.05 'Space Grotesk',Arial,sans-serif;color:#F6EB4F;margin-bottom:.3cqw}
+.sp,.sg{color:#FBF8EC}.sg{text-align:right}.sg h3{text-align:right}
+.mid{text-align:center;position:relative}
+.sky{position:relative;height:9cqw}
+.nsun{position:absolute;left:50%;top:0;width:8cqw;transform:translateX(-50%)}
+
+.heat{position:absolute;left:12%;width:76%;bottom:-1.5cqw;height:4cqw}
+.hw{animation:heat 2.4s ease-in-out infinite;opacity:0}.w2{animation-delay:.8s}.w3{animation-delay:1.6s}
+@keyframes heat{0%{opacity:0;transform:translateY(12px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-14px)}}
+.people{display:flex;justify-content:center;align-items:flex-end;gap:1cqw;border-bottom:.35cqw solid #3A9E3E;padding:0 .6cqw}
+.fig{height:14cqw;width:auto;animation:bob 1.6s ease-in-out infinite alternate}.f1{animation-delay:.3s}.f2{animation-delay:.6s}
+@keyframes bob{to{transform:translateY(-.35cqw)}}
+.mid .hard{font:700 3.6cqw/1.05 'Space Grotesk',Arial,sans-serif;margin:1.6cqw 0 1.2cqw;white-space:nowrap}
+.mid .hard span{background:#F6EB4F;color:#1B1B2F;padding:0 .15em;border-radius:.7cqw}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.6cqw;margin:0}
+.chips span{background:#FBF8EC;color:#1B1B2F;border-radius:999px;padding:.45cqw 1cqw;font:600 1.2cqw Inter,Arial,sans-serif}
+.need .src{position:absolute;left:6cqw;bottom:2cqw;margin:0;font-size:.95cqw;opacity:.75}
+.play .sp{animation:rise .7s ease-out both}.play .sg{animation:rise .7s .5s ease-out both}.play .mid{animation:rise .7s 1s ease-out both}
+</style>
+<section class="scene need" id="need" aria-label="Need"><div class="s169">
+<h2 class="ttl">The need</h2>
+<div class="need-grid">
+<div class="side sp"><h3>Polestar</h3><p>Wants a new pillar <span class="num">beyond selling cars</span></p><p><span class="num">Inclusion,</span>so far only in production</p><p>Needs to grow <span class="num">beyond Europe</span>78% of its sales in 2025</p></div>
+<div class="mid"><div class="sky"><svg class="nsun" viewBox="-70 -70 140 140" aria-hidden="true"><g class="nrays"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(0)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(30)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(60)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(90)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(120)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(150)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(180)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(210)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(240)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(270)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(300)"/><rect x="-5" y="-62" width="10" height="20" rx="5" fill="#FFA928" transform="rotate(330)"/></g><circle r="34" fill="#FFD23F" stroke="#FFA928" stroke-width="4"/></svg><svg class="heat" viewBox="0 0 300 80" aria-hidden="true"><g class="hw w1"><path d="M50 70 q8 -10 0 -20 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="#F6EB4F" stroke-width="5" stroke-linecap="round"/></g><g class="hw w2"><path d="M150 70 q8 -10 0 -20 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="#F6EB4F" stroke-width="5" stroke-linecap="round"/></g><g class="hw w3"><path d="M250 70 q8 -10 0 -20 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="#F6EB4F" stroke-width="5" stroke-linecap="round"/></g></svg></div><div class="people"><svg class="fig f0" viewBox="62 226 148 344" role="img" aria-label="An older woman with a walking stick"><g ><rect x="128" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="154" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="124" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="152" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M114 440 L120 332 Q150 318 180 332 L186 440 Z" fill="#EF7B5B"/><rect x="142" y="306" width="16" height="18" fill="#C68E63"/><circle cx="150" cy="288" r="28" fill="#C68E63"/><circle cx="150" cy="254" r="13" fill="#E2DDD3"/><path d="M121 286 Q124 258 150 258 Q176 258 179 286 Q150 270 121 286 Z" fill="#E2DDD3"/><path d="M122 352 L96 410" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/><path d="M94 410 L86 560" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M82 412 L106 408" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M178 352 L190 420" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/></g></svg><svg class="fig f1" viewBox="760 226 148 344" role="img" aria-label="A man in a powered wheelchair"><g >
+<rect x="790" y="490" width="80" height="34" rx="8" fill="#2A2F6E"/>
+<circle cx="810" cy="528" r="24" fill="#1B1B2F"/><circle cx="810" cy="528" r="8" fill="#F6EB4F"/><circle cx="870" cy="538" r="14" fill="#1B1B2F"/>
+<path d="M784 402 L790 482 L874 482" stroke="#1B1B2F" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M796 376 L802 474 L870 474 L870 454 L832 448 L826 376 Q810 364 796 376 Z" fill="#F6EB4F"/>
+<path d="M870 470 L874 522" stroke="#2A2F6E" stroke-width="18" stroke-linecap="round"/>
+<rect x="804" y="346" width="16" height="16" fill="#A8754E"/><circle cx="812" cy="328" r="26" fill="#A8754E"/>
+<path d="M785 326 Q786 296 812 298 Q840 298 838 326 Q824 312 785 326 Z" fill="#12121F"/>
+<rect x="860" y="448" width="22" height="14" rx="4" fill="#12121F"/><path d="M871 448 L871 434" stroke="#12121F" stroke-width="6" stroke-linecap="round"/>
+<path d="M824 402 L868 440" stroke="#A8754E" stroke-width="13" stroke-linecap="round"/>
+</g></svg><svg class="fig f2" viewBox="714 226 226 344" role="img" aria-label="A mother pushing a pram"><g ><rect x="738" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="764" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="734" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="762" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M724 440 L730 332 Q760 318 790 332 L796 440 Z" fill="#FBF8EC"/><rect x="752" y="306" width="16" height="18" fill="#6B4128"/><circle cx="760" cy="288" r="28" fill="#6B4128"/><path d="M729 280 Q730 240 760 236 Q792 240 791 280 Q760 268 729 280 Z" fill="#3A9E3E"/><circle cx="780" cy="246" r="10" fill="#3A9E3E"/><path d="M788 352 L830 390" stroke="#6B4128" stroke-width="14" stroke-linecap="round"/><path d="M830 390 L850 410" stroke="#1B1B2F" stroke-width="6"/><path d="M840 420 Q840 380 890 380 L930 380 L930 460 L840 460 Z" fill="#3A9E3E"/><path d="M840 420 Q850 372 910 372 L910 420 Z" fill="#FBF8EC"/><circle cx="910" cy="402" r="13" fill="#6B4128"/><path d="M850 460 L860 530 M920 460 L910 530" stroke="#1B1B2F" stroke-width="6"/><circle cx="860" cy="540" r="18" fill="#1B1B2F"/><circle cx="910" cy="540" r="18" fill="#1B1B2F"/></g></svg></div>
+<p class="hard">Getting out is <span>hard</span></p>
+<p class="chips"><span>Hot and humid</span><span>The bus stop is far</span><span>No room for a wheelchair</span></p></div>
+<div class="side sg"><h3>Singapore: value left uncaptured</h3><p><span class="num">Ageing fast</span>toward 2040</p><p><span class="num">Half a million+</span>point&#8209;to&#8209;point rides a day</p><p><span class="num">Only 3.1%</span>of private&#8209;hire cars are electric</p></div>
+</div>
+<p class="src">Sources: Polestar CEO statement and 2025 results; LTA (2026) point-to-point trips and private-hire EV share; Yang et al. (2017) uncaptured value.</p>
+</div></section>
+<style>
+.offer{background:#FBF8EC;color:#1B1B2F;padding:0;align-items:center}
+.offer .ttl{font:700 4.2cqw/1 'Space Grotesk',Arial,sans-serif;margin:0 0 2.4cqw}
+.ohead{display:flex;justify-content:space-between;align-items:flex-end;gap:2cqw;margin-bottom:2cqw}.ohead .ttl{margin:0}
+.chain .links{display:flex;align-items:center;gap:.5cqw}
+.chain span{display:flex;flex-direction:column;align-items:center;background:#fff;border:.15cqw solid #1B1B2F;border-radius:.8cqw;padding:.45cqw .9cqw;font:700 1.2cqw/1.15 'Space Grotesk',Arial}
+.chain span small{font:500 .85cqw Inter,Arial;opacity:.75}
+.chain span.new{background:#F6EB4F}
+.chain i{font-style:normal;font:700 1.6cqw Arial;color:#3D4FC1}
+.play .chain{animation:rise .7s .2s ease-out both}
+.offer .ttl span{background:#F6EB4F;padding:0 .15em;border-radius:.7cqw}
+.ogrid{display:grid;grid-template-columns:1.05fr 1fr;gap:3.2cqw;align-items:start}
+.olab{font:700 1.35cqw Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3D4FC1;margin:0 0 1.2cqw;padding-bottom:.8cqw;border-bottom:.2cqw solid #3D4FC1}
+.ocar{width:100%;height:auto;display:block}
+.olist{list-style:none;margin:1.2cqw 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.8cqw 1.6cqw}
+.oall{margin:1.2cqw 0 0;font:600 1.45cqw/1.3 Inter,Arial,sans-serif}.oall span{background:#F6EB4F;padding:0 .2em;border-radius:.4cqw}
+.olist li{display:flex;gap:.8cqw;align-items:center;font:600 1.45cqw/1.25 Inter,Arial,sans-serif}
+.olist b{flex:none;display:grid;place-items:center;width:2.4cqw;height:2.4cqw;border-radius:50%;background:#F6EB4F;border:.2cqw solid #1B1B2F;font:700 1.3cqw 'Space Grotesk',Arial}
+.svc{border-radius:1.6cqw;padding:1.6cqw 1.8cqw;margin-bottom:1.4cqw}
+.svc h3{font:700 2.2cqw/1.1 'Space Grotesk',Arial,sans-serif;margin:0 0 .4cqw}
+.svc .who{font:600 1.15cqw Inter,Arial,sans-serif;opacity:.8;margin:0 0 .9cqw}
+.svc ul{margin:0;padding-left:1.4cqw;font:500 1.45cqw/1.45 Inter,Arial,sans-serif}
+.svc.care{background:#3D4FC1;color:#FBF8EC}.svc.care h3{color:#F6EB4F}
+.svc.ride{background:#8ED1F2;color:#1B1B2F}
+.ostrip{margin-top:2cqw;display:flex;flex-wrap:wrap;gap:.7cqw;align-items:center;font:600 1.25cqw Inter,Arial,sans-serif}
+.ostrip span{background:#1B1B2F;color:#FBF8EC;border-radius:999px;padding:.45cqw 1.1cqw}
+.ostrip em{font-style:normal;color:#3D4FC1;margin-right:.4cqw}
+.ostrip.pay{margin-top:.8cqw}.ostrip.pay span{background:#F6EB4F;color:#1B1B2F}
+.offer .s169{padding-top:3.2cqw;padding-bottom:3.2cqw}
+.play .opr{animation:rise .7s ease-out both}.play .care{animation:rise .7s .5s ease-out both}.play .ride{animation:rise .7s .9s ease-out both}.play .ostrip{animation:rise .7s 1.3s ease-out both}
+.play .cdot{animation:pop .5s ease-out both}.play .cdot:nth-of-type(2){animation-delay:.2s}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.cdot{transform-box:fill-box;transform-origin:center}
+</style>
+<section class="scene offer" id="offer" aria-label="What we offer"><div class="s169">
+<h2 class="ttl">What we <span>offer</span></h2>
+<div class="ogrid">
+ <div class="opr"><p class="olab">Product · one car for everyone</p><svg class="ocar" viewBox="860 200 610 380" role="img" aria-label="The Care car with a ramp, a low flat floor, a swivel seat and locks for a wheelchair or a pram"><g >
+<path d="M1040 480 L890 556 L890 560 L1060 490 Z" fill="#3D4FC1"/>
+<rect x="1000" y="330" width="440" height="170" rx="40" fill="#1B1B2F"/>
+<path d="M1040 330 Q1070 230 1170 228 L1380 228 Q1430 230 1440 310 L1440 330 Z" fill="#1B1B2F"/>
+<rect x="1190" y="248" width="110" height="72" rx="10" fill="#F6EB4F"/><rect x="1312" y="248" width="104" height="72" rx="10" fill="#F6EB4F"/>
+<rect x="1040" y="260" width="130" height="220" rx="8" fill="#2A2F6E"/><g aria-hidden="true"><path d="M1074 448 a34 10 0 1 0 68 0" fill="none" stroke="#8ED1F2" stroke-width="3" stroke-dasharray="6 5"/><rect x="1101" y="410" width="14" height="38" rx="4" fill="#FBF8EC"/><rect x="1070" y="392" width="78" height="22" rx="9" fill="#FBF8EC"/><rect x="1128" y="318" width="22" height="86" rx="9" fill="#FBF8EC"/></g>
+<circle cx="1090" cy="504" r="46" fill="#12121F"/><circle cx="1090" cy="504" r="20" fill="#3D4FC1"/>
+<circle cx="1360" cy="504" r="46" fill="#12121F"/><circle cx="1360" cy="504" r="20" fill="#3D4FC1"/>
+<rect x="1200" y="380" width="170" height="40" rx="20" fill="#F6EB4F"/><text x="1285" y="408" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="24" fill="#1B1B2F">CARE</text>
+</g><rect x="860" y="556" width="610" height="8" rx="4" fill="#3A9E3E"/><g class="cdot"><circle cx="930" cy="500" r="26" fill="#F6EB4F" stroke="#1B1B2F" stroke-width="4"/><text x="930" y="509" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="28" fill="#1B1B2F">1</text></g><g class="cdot"><circle cx="1105" cy="262" r="26" fill="#F6EB4F" stroke="#1B1B2F" stroke-width="4"/><text x="1105" y="271" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="28" fill="#1B1B2F">2</text></g><g class="cdot"><circle cx="1090" cy="352" r="26" fill="#F6EB4F" stroke="#1B1B2F" stroke-width="4"/><text x="1090" y="361" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="28" fill="#1B1B2F">3</text></g><g class="cdot"><circle cx="1400" cy="430" r="26" fill="#F6EB4F" stroke="#1B1B2F" stroke-width="4"/><text x="1400" y="439" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="28" fill="#1B1B2F">4</text></g></svg>
+  <ul class="olist"><li><b>1</b>Ramp for a wheelchair</li><li><b>2</b>Low, flat floor and wide door</li><li><b>3</b>Swivel seat for stick and walker users</li><li><b>4</b>Locks for a wheelchair or a pram</li></ul>
+  <p class="oall">Built for access, <span>comfortable for everyone</span>: the same car carries Care and Ride riders.</p>
+ </div>
+ <div><p class="olab">Service</p>
+  <div class="svc care"><h3>Polestar Care</h3><p class="who">Older people, wheelchair users, patients, parents with a pram</p><ul><li>Every driver is Care-trained</li><li>A real person on the hotline</li><li>Family can book and follow the trip</li><li>Shared pickups, for example from a hospital or a community group</li></ul></div>
+  <div class="svc ride"><h3>Polestar Ride</h3><p class="who">Everyone: Care cars in their quiet hours, later also Polestar cars</p><ul><li>Fixed fare, shown before booking</li><li>Business accounts in a Polestar</li></ul></div>
+  <p class="ostrip pay"><em>Care is co-paid by:</em><span>Riders</span><span>Government (MET)</span><span>Hospitals</span><span>Supermarkets</span><span>Companies (Community Chest)</span><span>Community centres</span></p>
+ </div>
+</div>
+<p class="ostrip"><em>Book by:</em><span>App</span><span>Hotline</span><span>Partners</span><span>Grab and Gojek</span></p>
+</div></section>
+<style>
+.how{background:#3D4FC1;color:#FBF8EC;padding:0;align-items:center}
+.how .ttl{font:700 4.2cqw/1 'Space Grotesk',Arial,sans-serif;margin:0 0 2.4cqw}
+.how .ttl span{background:#F6EB4F;color:#1B1B2F;padding:0 .15em;border-radius:.7cqw}
+.hgrid{display:grid;grid-template-columns:1fr .32fr 1fr;align-items:end}
+.chain{display:flex;flex-direction:column;align-items:stretch}
+.hbox{border-radius:1.4cqw;padding:1cqw 1.4cqw;background:#1B1B2F}
+.hbox h3{font:700 1.75cqw/1.15 'Space Grotesk',Arial,sans-serif;margin:0}
+.hbox p{font:500 1.15cqw/1.3 Inter,Arial,sans-serif;margin:.3cqw 0 0;opacity:.85}
+.hbox.today{background:#2A3AA8;border:.18cqw solid #8ED1F2}
+.hbox.new{background:#F6EB4F;color:#1B1B2F}.hbox.new p{opacity:1}
+.hbox.new .tag{display:inline-block;font:700 .95cqw Inter,Arial,sans-serif;letter-spacing:.08em;background:#1B1B2F;color:#F6EB4F;border-radius:999px;padding:.2cqw .7cqw;margin-bottom:.4cqw}
+.down{text-align:center;font:700 1.2cqw Inter,Arial,sans-serif;color:#8ED1F2;padding:.45cqw 0;line-height:1}
+.down b{display:block;font-size:1.8cqw;color:#FBF8EC}
+.arrows{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:1.6cqw;font:700 1.1cqw Inter,Arial,sans-serif;color:#8ED1F2;text-align:center}
+.arrows .big{font-size:5cqw;line-height:1;color:#F6EB4F}
+.parts h4{font:700 1.35cqw Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F6EB4F;margin:0 0 1cqw;padding-bottom:.7cqw;border-bottom:.2cqw solid #F6EB4F}
+.pcard{display:grid;grid-template-columns:9cqw 1fr;gap:1cqw;align-items:baseline;padding:.8cqw 0;border-bottom:.12cqw solid rgba(251,248,236,.25)}
+.pcard b{font:700 1.6cqw 'Space Grotesk',Arial,sans-serif;color:#F6EB4F}
+.pcard span{font:500 1.35cqw/1.3 Inter,Arial,sans-serif}
+.hline{display:flex;gap:.8cqw;margin-top:2.2cqw;align-items:stretch}
+.hline div{flex:1;background:#FBF8EC;color:#1B1B2F;border-radius:1cqw;padding:.8cqw 1cqw}
+.hline div b{display:block;font:700 1.7cqw 'Space Grotesk',Arial,sans-serif;color:#3D4FC1}
+.hline div span{font:600 1.15cqw/1.25 Inter,Arial,sans-serif}
+.hline div.stop{background:#F6EB4F}
+.how .ic{width:2.4cqw;height:2.4cqw;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.how .hbox{display:grid;grid-template-columns:auto 1fr;column-gap:1cqw;align-items:center}.how .hbox h3,.how .hbox p,.how .hbox .tag{grid-column:2}.how .hbox .ic{grid-row:1/span 3;color:#8ED1F2}.how .hbox.new .ic{color:#1B1B2F}.how .hbox.new .tag{justify-self:start}
+.how .pcard{grid-template-columns:3cqw 11cqw 1fr;align-items:center}.how .pcard .ic{color:#F6EB4F;width:2.6cqw;height:2.6cqw}
+.how .hline div .ic{float:right;color:#3D4FC1;width:2.2cqw;height:2.2cqw}
+.how .clab{font:700 1.35cqw Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F6EB4F;margin:0 0 1cqw;padding-bottom:.7cqw;border-bottom:.2cqw solid #F6EB4F}.how .ttl{margin-bottom:1.6cqw}
+.play .chain{animation:rise .7s ease-out both}.play .arrows{animation:rise .6s .6s ease-out both}.play .parts{animation:rise .7s .9s ease-out both}.play .hline{animation:rise .7s 1.3s ease-out both}
+</style>
+<section class="scene how" id="how" aria-label="How Polestar does it"><div class="s169">
+<h2 class="ttl">How Polestar <span>does it</span></h2>
+<div class="hgrid">
+ <div class="chain">
+  <h4 class="clab">Who runs it</h4>
+  <div class="hbox"><svg viewBox="0 0 24 24" class="ic"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M11 21v-3h2v3"/></svg><h3>Geely</h3><p>Controls about two-thirds of Polestar</p></div>
+  <div class="down"><b>↓</b></div>
+  <div class="hbox"><svg viewBox="0 0 24 24" class="ic"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M11 21v-3h2v3"/></svg><h3>Polestar</h3><p>Wants a new pillar beyond selling cars</p></div>
+  <div class="down"><b>↓</b></div>
+  <div class="hbox today"><svg viewBox="0 0 24 24" class="ic"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M11 21v-3h2v3"/></svg><h3>Polestar Automotive (Singapore)</h3><p>Holding company that exists today</p></div>
+  <div class="down"><b>↓</b>sets up</div>
+  <div class="hbox new"><svg viewBox="0 0 24 24" class="ic"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M12 9v8M8 13h8"/></svg><span class="tag">NEW</span><h3>Polestar Care &amp; Ride</h3><p>Owns the private-hire fleet and runs both services</p></div>
+ </div>
+ <div class="arrows"><span class="big">←</span>plugs in what<br>already exists</div>
+ <div class="parts"><h4>What each part brings</h4>
+  <div class="pcard"><svg viewBox="0 0 24 24" class="ic"><path d="M3 16v-4l2-5h11l3 5h2v4z"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M5.5 12h13"/></svg><b>Geely › LEVC</b><span>The platform for the Care car</span></div>
+  <div class="pcard"><svg viewBox="0 0 24 24" class="ic"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3M9 8h6M9 11.5h6"/></svg><b>Geely › CaoCao</b><span>Know-how and app from 1,000+ accessible cars</span></div>
+  <div class="pcard"><svg viewBox="0 0 24 24" class="ic"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg><b>Polestar</b><span>Brand and design of the Care car</span></div>
+  <div class="pcard"><svg viewBox="0 0 24 24" class="ic"><path d="M14.5 5.5a4 4 0 0 0 4.8 5.3L21 12.5 12.5 21l-1.7-1.7a4 4 0 0 0-5.3-4.8L3 12l3-3 2.5 2.5L11 9 8.5 6.5l3-3z"/></svg><b>Wearnes</b><span>Servicing in Singapore</span></div>
+ </div>
+</div>
+<div class="hline">
+ <div><svg viewBox="0 0 24 24" class="ic"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M11 21v-3h2v3"/></svg><b>2027</b><span>Set up the company; develop the Care car</span></div>
+ <div><svg viewBox="0 0 24 24" class="ic"><path d="M3 16v-4l2-5h11l3 5h2v4z"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M5.5 12h13"/></svg><b>2029</b><span>Pilot with 100–200 cars</span></div>
+ <div class="stop"><svg viewBox="0 0 24 24" class="ic"><path d="M4 19h16M6 15l4-4 3 3 5-6"/><path d="M15 8h3v3"/></svg><b>2030</b><span>Review the pilot; grow as Care fills the cars</span></div>
+ <div><svg viewBox="0 0 24 24" class="ic"><path d="M3 16v-4l2-5h11l3 5h2v4z"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M5.5 12h13"/></svg><b>2040</b><span>About 770 Care cars</span></div>
+</div>
+</div></section>
+<style>
+.win{background:#FBF8EC;color:#1B1B2F;padding:0;align-items:center}
+.win .ttl,.gap .ttl{font:700 4.2cqw/1 'Space Grotesk',Arial,sans-serif;margin:0 0 2.4cqw}
+.win .ttl span{background:#F6EB4F;padding:0 .15em;border-radius:.7cqw}
+.wgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.8cqw;align-items:stretch}.wcol{display:flex;flex-direction:column}.wcol .nums{margin-top:auto;padding-top:1.2cqw}.wcol .nums div{display:block}.wcol .nums b{display:block;margin-bottom:.2cqw}.wcol .nums span{display:block}
+.wcol{border-radius:1.6cqw;padding:1.8cqw}
+.wcol .ic{width:3.4cqw;height:3.4cqw;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wcol h3{font:700 2.3cqw/1.1 'Space Grotesk',Arial,sans-serif;margin:.8cqw 0 1.2cqw}
+.wcol ul{margin:0;padding-left:1.3cqw;font:500 1.45cqw/1.45 Inter,Arial,sans-serif}
+.wcol li+li{margin-top:.5cqw}
+.w1{background:#8ED1F2}.w2{background:#3A9E3E;color:#FBF8EC}.w3{background:#3D4FC1;color:#FBF8EC}.w3 h3{color:#F6EB4F}
+.nums{display:grid;grid-template-columns:1fr;gap:.8cqw;margin-top:1cqw}
+.nums div{background:#FBF8EC;color:#1B1B2F;border-radius:1cqw;padding:.7cqw 1cqw;display:flex;align-items:baseline;gap:1cqw}
+.nums b{font:700 2cqw 'Space Grotesk',Arial,sans-serif;color:#3D4FC1;white-space:nowrap}
+.nums span{font:600 1.2cqw/1.25 Inter,Arial,sans-serif}
+.win .src,.gap .src{position:absolute;left:6cqw;bottom:2cqw;margin:0;font-size:.95cqw;opacity:.7}
+.play .w1{animation:rise .7s ease-out both}.play .w2{animation:rise .7s .4s ease-out both}.play .w3{animation:rise .7s .8s ease-out both}
+.gap{background:#3D4FC1;color:#FBF8EC;padding:0;align-items:center}
+.gap .ttl span{background:#F6EB4F;color:#1B1B2F;padding:0 .15em;border-radius:.7cqw}
+.gtab{width:100%;border-collapse:separate;border-spacing:.6cqw .5cqw;font:500 1.35cqw/1.3 Inter,Arial,sans-serif}
+.gtab th{font:700 1.5cqw/1.15 'Space Grotesk',Arial,sans-serif;text-align:left;padding:.6cqw .9cqw;vertical-align:bottom}
+.gtab th small{display:block;font:500 1.05cqw Inter,Arial,sans-serif;opacity:.8;margin-top:.2cqw}
+.gtab th.us{background:#F6EB4F;color:#1B1B2F;border-radius:1cqw 1cqw 0 0}
+.gtab td{background:rgba(27,27,47,.45);border-radius:.8cqw;padding:.6cqw .9cqw}
+.gtab td.row{background:none;font-weight:700;color:#8ED1F2;padding-left:0;width:14%}
+.gtab td.us{background:#F6EB4F;color:#1B1B2F;font-weight:600}
+.gtab .y::before{content:'✓ ';color:#3A9E3E;font-weight:800}.gtab .n::before{content:'✗ ';color:#F2A7C3;font-weight:800}.gtab .m::before{content:'~ ';color:#F6EB4F;font-weight:800}
+.gtab td.us.y::before{color:#1B7A2B}
+.gch{margin-top:1.6cqw;background:#FBF8EC;color:#1B1B2F;border-radius:1.2cqw;padding:1.1cqw 1.5cqw;display:grid;grid-template-columns:auto 1fr;gap:1.4cqw;align-items:center}
+.gch b{font:700 1.8cqw 'Space Grotesk',Arial,sans-serif;color:#3D4FC1}
+.gch p{margin:0;font:500 1.35cqw/1.4 Inter,Arial,sans-serif}
+.play .gtab{animation:rise .6s ease-out both}
+.play .gtab th.us{animation:usin .6s .7s cubic-bezier(.2,1.4,.4,1) both,glow 2.4s 2.2s ease-in-out infinite}
+.play .gtab td.us{animation:usin .5s cubic-bezier(.2,1.4,.4,1) both}
+.play .gtab tbody tr:nth-child(1) td.us{animation-delay:1.1s}
+.play .gtab tbody tr:nth-child(2) td.us{animation-delay:1.35s}
+.play .gtab tbody tr:nth-child(3) td.us{animation-delay:1.6s}
+.play .gtab tbody tr:nth-child(4) td.us{animation-delay:1.85s}
+@keyframes usin{from{opacity:0;transform:translateX(3cqw) scale(.9)}to{opacity:1;transform:none}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(246,235,79,0)}50%{box-shadow:0 0 0 .5cqw rgba(246,235,79,.35)}}
+.play .gch{animation:rise .7s 2.2s ease-out both}
+</style>
+<section class="scene win" id="win" aria-label="Who gains"><div class="s169">
+<h2 class="ttl">Everyone gets <span>somewhere</span></h2>
+<div class="wgrid">
+ <div class="wcol w1"><svg viewBox="0 0 24 24" class="ic"><circle cx="12" cy="6" r="3"/><path d="M12 9v7M8 21l4-5 4 5M7 12h10"/><path d="M17.5 12v9"/></svg><h3>Riders</h3><ul><li>Out of the house on their own: lunch, mahjong, the market, family</li><li>A Care-trained driver and a car that fits a wheelchair or a pram</li></ul>
+  <div class="nums"><div><b>Door to door</b><span>no walk, no heat, no transfers</span></div><div><b>Fixed fare</b><span>shown before booking, often co-paid</span></div></div></div>
+ <div class="wcol w2"><svg viewBox="0 0 24 24" class="ic"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l6 3v14M16 21v-9h3v9"/></svg><h3>Singapore</h3><ul><li>Older people stay active and connected as the city ages</li><li>Rides instead of more private cars</li></ul>
+  <div class="nums"><div><b>Point-to-point</b><span>transport LTA already regulates and wants open to wheelchair users</span></div><div><b>~1,500+</b><span>jobs by 2040: drivers, plus hotline, depot and office</span></div></div></div>
+ <div class="wcol w3"><svg viewBox="0 0 24 24" class="ic"><path d="M4 19h16M6 15l4-4 3 3 5-6"/><path d="M15 8h3v3"/></svg><h3>Polestar</h3><ul><li>A new pillar beyond selling cars</li><li>Inclusion that reaches riders, not only production</li></ul>
+  <div class="nums"><div><b>S$45–52k</b><span>profit per car a year</span></div><div><b>Early mover</b><span>the first all-electric ride fleet</span></div></div></div>
+</div>
+</div></section>
+
+
+<section class="scene ap cob" id="sdg" aria-label="SDGs"><div class="s169">
+<h2 class="at">The SDGs we <span>work on</span></h2>
+<div class="sdgs"><div class="sdg"><i style="background:#4C9F38">3</i><div><b>Good health and well-being</b><p>Trips to clinics, dialysis and day care; older people stay active instead of staying home</p></div></div><div class="sdg"><i style="background:#DD1367">10</i><div><b>Reduced inequalities</b><p>One accessible car for everyone, fixed fares, subsidies and partners who co-pay</p></div></div><div class="sdg"><i style="background:#FD9D24">11</i><div><b>Sustainable cities and communities</b><p>Inclusive point-to-point transport in a car-lite city: rides, not more private cars</p></div></div><div class="sdg"><i style="background:#A21942">8</i><div><b>Decent work</b><p>About 1,500 Care-trained drivers by 2040 with a guaranteed minimum; older workers welcome</p></div></div><div class="sdg"><i style="background:#BF8B2E">12</i><div><b>Responsible consumption and production</b><p>Polestar owns every car and takes it back at year 10: refurbish and resell, or recycle close to home</p></div></div><div class="sdg"><i style="background:#3F7E44">13</i><div><b>Climate action</b><p>An all-electric fleet in a market where 97% of ride cars are not electric</p></div></div></div>
+<a class="fbl" href="https://ftrvrndnd.github.io/classprojectg2/#canvas" target="_blank" rel="noopener">See them in our Flourishing Business Canvas ↗</a>
+</div></section>
+<section class="scene gap" id="gap" aria-label="Competition"><div class="s169">
+<h2 class="ttl">The gap <span>nobody fills</span></h2>
+<table class="gtab"><thead><tr><th></th><th>Public transport<small>MRT and buses</small></th><th>Medical transport<small>MET providers</small></th><th>Grab<small>GrabAssist Plus</small></th><th class="us">Polestar Care</th></tr></thead><tbody>
+<tr><td class="row">Which trips</td><td class="y">Any</td><td class="n">Medical only</td><td class="n">Hospital only</td><td class="us y">Any: clinic, market, family</td></tr>
+<tr><td class="row">Door to door</td><td class="n">Walk, wait in the heat, transfer</td><td class="y">Yes, booked ahead</td><td class="y">Yes</td><td class="us y">Yes</td></tr>
+<tr><td class="row">Trained help</td><td class="n">Not on the trip</td><td class="y">Escorts</td><td class="m">A 1-hour course, only on getting wheelchair users in and out</td><td class="us y">Every driver Care-trained, including dementia awareness</td></tr>
+<tr><td class="row">The car</td><td class="m">Accessible buses</td><td class="y">Vans with lifts</td><td class="m">Drivers' own cars</td><td class="us y">One accessible car for everyone</td></tr>
+</tbody></table>
+<div class="gch"><b>Grab is also a channel</b><p>Polestar Care can serve Grab's wheelchair bookings, and Care cars can take Ride trips on Grab in their quiet hours.</p></div>
+</div></section>
+<style>
+.price{background:#FBF8EC;color:#1B1B2F;padding:0;align-items:center}
+.price .ttl{font:700 4.2cqw/1 'Space Grotesk',Arial,sans-serif;margin:0 0 .8cqw}
+.price .ttl span{background:#F6EB4F;padding:0 .15em;border-radius:.7cqw}
+.price .sub{font:600 1.6cqw/1.3 Inter,Arial,sans-serif;margin:0 0 2.2cqw;color:#3D4FC1}
+.prow{display:grid;grid-template-columns:30cqw 1fr;gap:1.6cqw;align-items:center;margin-bottom:1.3cqw}
+.plab b{display:block;font:700 1.8cqw/1.15 'Space Grotesk',Arial,sans-serif}
+.plab small{display:block;font:500 1.15cqw/1.3 Inter,Arial,sans-serif;opacity:.75;margin-top:.2cqw}
+.ptrack{display:flex;align-items:center;gap:1cqw;height:3.2cqw}
+.ptrack i{display:block;height:100%;width:var(--w);min-width:1.2cqw;border-radius:.8cqw;background:#8ED1F2;transform-origin:left}
+.ptrack span{font:700 2cqw 'Space Grotesk',Arial,sans-serif;white-space:nowrap}
+.prow.da i{background:#EF7B5B}.prow.mt i{background:#C7CBEA}.prow.tx i{background:#8ED1F2}.prow.pt i{background:#3A9E3E}
+.prow.us{background:#3D4FC1;color:#FBF8EC;border-radius:1.2cqw;padding:.9cqw 1.2cqw;margin-left:-1.2cqw;margin-right:-1.2cqw}
+.prow.us i{background:#F6EB4F}.prow.us b{color:#F6EB4F}.prow.us small{opacity:.9}
+.play .ptrack i{animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+.play .prow:nth-child(2) i{animation-delay:.2s}.play .prow:nth-child(3) i{animation-delay:.4s}.play .prow:nth-child(4) i{animation-delay:.6s}.play .prow.us{animation:rise .6s 1.1s ease-out both}.play .prow.us i{animation-delay:1.3s}
+.prow{grid-template-columns:24cqw 17cqw 1fr!important}
+.ptime{display:flex;align-items:center;gap:.6cqw;font:600 1.3cqw/1.25 Inter,Arial,sans-serif}
+.ptime .clk{flex:none;width:1.8cqw;height:1.8cqw;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.phead{margin-bottom:.4cqw}.phead span{font:700 1.1cqw Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#3D4FC1}
+.play .prow:nth-child(5) i{animation-delay:.6s}.play .prow:nth-child(2) i{animation-delay:0s}.play .prow:nth-child(3) i{animation-delay:.2s}.play .prow:nth-child(4) i{animation-delay:.4s}
+.prow:not(.phead) .ptime{align-self:center;padding:.6cqw .9cqw;border-radius:.8cqw;color:#1B1B2F;margin-right:1.2cqw}
+.play .prow:not(.phead) .ptime{animation:tpop .5s ease both}
+.prow.pt .ptime{background:#3A9E3E;color:#fff}.prow.mt .ptime{background:#C7CBEA}.prow.tx .ptime{background:#8ED1F2}.prow.us .ptime{background:#F6EB4F;color:#1B1B2F}
+.play .prow:nth-child(2) .ptime{animation-delay:.1s}.play .prow:nth-child(3) .ptime{animation-delay:.3s}.play .prow:nth-child(4) .ptime{animation-delay:.5s}.play .prow:nth-child(5) .ptime{animation-delay:1.2s}
+@keyframes tpop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+</style>
+<section class="scene price" id="price" aria-label="Price comparison"><div class="s169">
+<h2 class="ttl">Same trip, <span>fair price</span></h2>
+<p class="sub">To the clinic and back, 8 km each way, for a wheelchair user</p>
+<div class="pbars"><div class="prow phead"><div></div><div class="ptime"><span>Time</span></div><div class="ptrack"><span>Price, round trip</span></div></div><div class="prow pt"><div class="plab"><b>Public transport</b><small>Senior fare, if you can walk and transfer</small></div><div class="ptime"><svg viewBox="0 0 24 24" class="clk"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>30–60 min each way</span></div><div class="ptrack"><i style="--w:1.5%"></i><span>S$2</span></div></div><div class="prow mt"><div class="plab"><b>Medical escort (MET)</b><small>Van S$80 + door to door S$20 + escort S$75 (3 hours min.)</small></div><div class="ptime"><svg viewBox="0 0 24 24" class="clk"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Book 2–5 days ahead</span></div><div class="ptrack"><i style="--w:88.0%"></i><span>S$100–175</span></div></div><div class="prow tx"><div class="plab"><b>GrabAssist Plus</b><small>S$32.40 each way for 8 km + S$3 per 5 min waiting, only from hospitals</small></div><div class="ptime"><svg viewBox="0 0 24 24" class="clk"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Same day or up to 7 days ahead</span></div><div class="ptrack"><i style="--w:35.2%"></i><span>S$65–70</span></div></div><div class="prow us"><div class="plab"><b>Polestar Care</b><small>S$23 each way with the Care fee, stay in your wheelchair, any trip</small></div><div class="ptime"><svg viewBox="0 0 24 24" class="clk"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Same day, in the app or by phone</span></div><div class="ptrack"><i style="--w:23.1%"></i><span>S$46</span></div></div></div>
+</div></section>
+<style>
+.close{background:#3D4FC1;color:#FBF8EC;padding:0;align-items:center}
+.close .pre{font:600 2.2cqw/1.2 Inter,Arial,sans-serif;margin:0;opacity:.9}
+.close .ttl{font:700 5.4cqw/1 'Space Grotesk',Arial,sans-serif;margin:.6cqw 0 2.4cqw}
+.close .ttl span{background:#F6EB4F;color:#1B1B2F;padding:0 .15em;border-radius:.8cqw}
+.cgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:3cqw;align-items:center}
+.asks{display:grid;gap:1.1cqw}
+.ask{background:#FBF8EC;color:#1B1B2F;border-radius:1.3cqw;padding:1.1cqw 1.5cqw;border-left:.7cqw solid #F6EB4F}
+.ask small{display:block;font:700 1.15cqw Inter,Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#3D4FC1;margin-bottom:.2cqw}
+.ask b{font:700 2cqw/1.2 'Space Grotesk',Arial,sans-serif}
+.cart{display:flex;align-items:flex-end}
+.cart svg{display:block;height:auto}
+.cart .sen{width:52%}.cart .cc{width:48%;margin-left:-4%}
+.cend{margin-top:2cqw;display:flex;align-items:center;gap:1.4cqw;flex-wrap:wrap}
+.cend b{font:700 2.6cqw 'Space Grotesk',Arial,sans-serif;color:#F6EB4F}
+.cend span{font:600 1.5cqw Inter,Arial,sans-serif;background:#1B1B2F;border-radius:999px;padding:.5cqw 1.3cqw}
+.play .ask{animation:rise .6s ease-out both}.play .ask:nth-child(2){animation-delay:.3s}.play .ask:nth-child(3){animation-delay:.6s}
+.play .cart .sen{animation:walkin 1.6s .4s ease-out both}.play .cart .cc{animation:carin 1.2s ease-out both}.play .cend{animation:rise .7s 1.2s ease-out both}
+@keyframes walkin{from{opacity:0;transform:translateX(-6cqw)}to{opacity:1;transform:none}}
+@keyframes carin{from{opacity:0;transform:translateX(10cqw)}to{opacity:1;transform:none}}
+</style>
+<section class="scene close noride" id="close" aria-label="Closing"><div class="s169">
+<p class="pre">Your parents drove you everywhere.</p>
+<h2 class="ttl">Now it's <span>our turn.</span></h2>
+<div class="cgrid">
+ <div class="asks">
+  <div class="ask"><small>Polestar and Geely</small><b>Let inclusion reach the road, not only the factory</b></div>
+  <div class="ask"><small>Government: LTA, MOH, AIC</small><b>Everyday trips can count as care too</b></div>
+  <div class="ask"><small>Hospitals, supermarkets, communities</small><b>The first Care rides could start at your door</b></div>
+ </div>
+ <div class="cart" aria-hidden="true">
+  <svg class="sen" viewBox="60 230 640 340"><g class="old o1"><rect x="128" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="154" y="430" width="18" height="130" rx="8" fill="#5A4A3A"/><rect x="124" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="152" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M114 440 L120 332 Q150 318 180 332 L186 440 Z" fill="#EF7B5B"/><rect x="142" y="306" width="16" height="18" fill="#C68E63"/><circle cx="150" cy="288" r="28" fill="#C68E63"/><circle cx="150" cy="254" r="13" fill="#E2DDD3"/><path d="M121 286 Q124 258 150 258 Q176 258 179 286 Q150 270 121 286 Z" fill="#E2DDD3"/><path d="M122 352 L96 410" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/><path d="M94 410 L86 560" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M82 412 L106 408" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M178 352 L190 420" stroke="#C68E63" stroke-width="14" stroke-linecap="round"/></g><g class="old o2"><rect x="308" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="334" y="430" width="18" height="130" rx="8" fill="#1B1B2F"/><rect x="304" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="332" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M294 440 L300 332 Q330 318 360 332 L366 440 Z" fill="#3A9E3E"/><rect x="322" y="306" width="16" height="18" fill="#E8B58F"/><circle cx="330" cy="288" r="28" fill="#E8B58F"/><path d="M301 284 Q302 254 330 256 Q360 256 359 282 Q344 268 301 284 Z" fill="#E2DDD3"/><path d="M358 352 L390 410" stroke="#E8B58F" stroke-width="14" stroke-linecap="round"/><path d="M392 410 L400 560" stroke="#1B1B2F" stroke-width="7" stroke-linecap="round"/><path d="M380 410 Q392 398 404 410" stroke="#1B1B2F" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M302 352 L290 420" stroke="#E8B58F" stroke-width="14" stroke-linecap="round"/><path d="M316 300 Q330 308 344 300" stroke="#E2DDD3" stroke-width="6" fill="none" stroke-linecap="round"/></g><g class="old o3"><rect x="508" y="430" width="18" height="130" rx="8" fill="#7A5230"/><rect x="534" y="430" width="18" height="130" rx="8" fill="#7A5230"/><rect x="504" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><rect x="532" y="550" width="24" height="10" rx="5" fill="#1B1B2F"/><path d="M494 440 L500 332 Q530 318 560 332 L566 440 Z" fill="#B5651D"/><rect x="522" y="306" width="16" height="18" fill="#8A5A3B"/><circle cx="530" cy="288" r="28" fill="#8A5A3B"/><circle cx="530" cy="254" r="13" fill="#E2DDD3"/><path d="M501 286 Q504 258 530 258 Q556 258 559 286 Q530 270 501 286 Z" fill="#E2DDD3"/><path d="M558 352 L600 400" stroke="#8A5A3B" stroke-width="14" stroke-linecap="round"/><path d="M502 352 L570 404" stroke="#8A5A3B" stroke-width="14" stroke-linecap="round"/><g stroke="#1B1B2F" stroke-width="8" stroke-linecap="round" fill="none"><path d="M580 400 L650 400"/><path d="M586 400 L578 554"/><path d="M646 400 L654 554"/><path d="M582 470 L650 470"/></g><circle cx="578" cy="554" r="7" fill="#1B1B2F"/><circle cx="654" cy="554" r="7" fill="#1B1B2F"/></g><rect x="60" y="560" width="640" height="8" rx="4" fill="#3A9E3E"/></svg>
+  <svg class="cc" viewBox="860 200 610 370"><g >
+<path d="M1040 480 L890 556 L890 560 L1060 490 Z" fill="#3D4FC1"/>
+<rect x="1000" y="330" width="440" height="170" rx="40" fill="#1B1B2F"/>
+<path d="M1040 330 Q1070 230 1170 228 L1380 228 Q1430 230 1440 310 L1440 330 Z" fill="#1B1B2F"/>
+<rect x="1190" y="248" width="110" height="72" rx="10" fill="#F6EB4F"/><rect x="1312" y="248" width="104" height="72" rx="10" fill="#F6EB4F"/>
+<rect x="1040" y="260" width="130" height="220" rx="8" fill="#2A2F6E"/>
+<circle cx="1090" cy="504" r="46" fill="#12121F"/><circle cx="1090" cy="504" r="20" fill="#3D4FC1"/>
+<circle cx="1360" cy="504" r="46" fill="#12121F"/><circle cx="1360" cy="504" r="20" fill="#3D4FC1"/>
+<rect x="1200" y="380" width="170" height="40" rx="20" fill="#F6EB4F"/><text x="1285" y="408" text-anchor="middle" font-family="Space Grotesk, Arial" font-weight="700" font-size="24" fill="#1B1B2F">CARE</text>
+</g><rect x="860" y="556" width="610" height="8" rx="4" fill="#3A9E3E"/></svg>
+ </div>
+</div>
+<div class="cend"><b>There's a seat for everyone.</b></div>
+</div></section>
+<section class="scene ap cob noride" id="ctx0" aria-label="Behind the pitch"><div class="s169">
+<p class="eb">Ride with Care</p>
+<h2 class="at">Behind the <span>pitch</span></h2>
+<ol class="agenda"><li>Context and trends</li><li>Polestar's vision</li><li>Business model: FBC 2040</li><li>Create, deliver, capture value</li><li>Alternatives we explored</li><li>Evaluation</li><li>Finance</li><li>Impact</li><li>Risks</li><li>Next steps</li></ol>
+</div></section>
+<section class="scene ap crm noride" id="ctx" aria-label="Context and trends"><div class="s169">
+<h2 class="at">Today and <span>2040</span></h2>
+<table class="tt"><thead><tr><th></th><th>Today <small>published sources</small></th><th>By 2040 <small>trends and our view</small></th></tr></thead><tbody>
+<tr><td class="r">Ageing</td><td>21.4% of citizens are 65 or older (2026)</td><td>Over 29% of the population 65 or older (UN): a super-aged city</td></tr>
+<tr><td class="r">Living alone</td><td>88,400 seniors live alone, double 2015; 40% of over-75s live alone or with another senior</td><td>More older people at home with no family member to drive them</td></tr>
+<tr><td class="r">Getting around</td><td>Half a million+ point-to-point rides a day; car numbers frozen at 0% growth since 2018</td><td>Access over ownership; car-lite city</td></tr>
+<tr><td class="r">Rules</td><td>Since 2025 ride-hail licences must serve wheelchair users</td><td>Accessibility is the minimum, not a niche</td></tr>
+<tr><td class="r">Technology</td><td>Only 3.1% of private-hire cars are electric; driverless public rides planned from 2028</td><td>Electric fleets, part of them driverless; Care still needs people</td></tr>
+<tr><td class="r">Work</td><td>Re-employment age rises to 70 from 2029</td><td>Older people keep working, also as Care drivers</td></tr>
+<tr><td class="r">Polestar</td><td>Europe makes 78% of sales; inclusion only in production</td><td>A pillar beyond car sales, and growth in Asia</td></tr>
+</tbody></table>
+</div></section>
+
+<section class="scene ap crm noride" id="vision" aria-label="Polestar's vision"><div class="s169">
+<h2 class="at">Where Polestar <span>wants to be</span></h2>
+<div class="vis"><div class="vy"><b>2030</b><p>Polestar runs Singapore's first all-electric Care fleet. The pilot of 100–200 cars is reviewed, with the first hospital and eldercare contracts signed.</p></div>
+<div class="vy big"><b>2040</b><p>Polestar moves everyone, not only people who can drive: about 770 accessible electric Care cars in Singapore, every car taken back at year 10, and a model ready for other Asian cities.</p></div></div>
+<div class="why3"><div><b>A new pillar</b>beyond selling cars</div><div><b>Inclusion</b>that reaches riders, not only production</div><div><b>Growth in Asia</b>from a base in Singapore</div></div>
+</div></section>
+<section class="scene ap cob noride" id="fbc" aria-label="Flourishing Business Canvas"><div class="s169">
+<h2 class="at">Flourishing Business Canvas: <span>2040</span></h2>
+<div class="fcs"><div class="fc soc"><b>Needs</b><p>Getting around in a super-aged city: over 29% of people 65 or older</p></div><div class="fc soc"><b>Stakeholders</b><p>The government becomes a partner in Care, with wider subsidies for older riders</p></div><div class="fc eco"><b>Value co-creation</b><p>Older riders stay active in their community; families and hospitals share the care</p></div><div class="fc eco"><b>Value co-destruction</b><p>Driverless cars cut Ride jobs, so Ride drivers are retrained for Care</p></div><div class="fc eco"><b>Partnerships</b><p>Hospitals, eldercare centres, the government and partners in new Asian cities</p></div><div class="fc eco"><b>Activities</b><p>Care and Ride at full scale; the model copied to other Asian cities</p></div><div class="fc eco"><b>Resources</b><p>Certified Care drivers, trip data and a playbook to copy</p></div><div class="fc eco"><b>Channels</b><p>Driverless Ride cars booked in the app; every Care trip keeps a trained driver</p></div><div class="fc eco"><b>Governance</b><p>Polestar is responsible for each car until its next owner or recycler; none dumped abroad</p></div><div class="fc env"><b>Biophysical stocks</b><p>Good cars are refurbished and resold; the rest are recycled close to home</p></div><div class="fc env"><b>Ecosystem services</b><p>A cleaner grid with solar and imported green power for an all-electric fleet</p></div><div class="fc env"><b>Ecosystem actors</b><p>Communities abroad protected from dumped cars; only certified recycling mills</p></div></div>
+<p class="fn"><i class="lgd soc"></i>Society &nbsp; <i class="lgd eco"></i>Economy: our business model &nbsp; <i class="lgd env"></i>Environment. Twelve of the 16 blocks.</p><a class="fbl" href="https://ftrvrndnd.github.io/classprojectg2/#canvas" target="_blank" rel="noopener">Open the full interactive canvas on our website ↗</a>
+</div></section>
+<section class="scene ap crm noride" id="value" aria-label="Create, deliver, capture"><div class="s169">
+<h2 class="at">How value is <span>created, delivered and captured</span></h2>
+<div class="v3">
+<div><b>Create</b><ul><li>The Care car on LEVC's accessible platform, from the Geely group</li><li>Care-trained drivers, including dementia awareness</li><li>One app and a real person on the hotline; family can follow the trip</li></ul></div>
+<div><b>Deliver</b><ul><li>Booked private-hire trips: app, hotline, hospitals and partners, later Grab and Gojek</li><li>Care first; Ride in each car's quiet hours (8 Care + 12 Ride trips a day)</li><li>Pilot of 100–200 cars in 2029, about 770 by 2040</li></ul></div>
+<div><b>Capture</b><ul><li>Fixed fares: S$23 a Care trip (with the Care fee), S$15 a Ride trip</li><li>Polestar keeps 50%, which includes the car; drivers keep 50%</li><li>Partner contracts of S$15k per car a year, and subsidies (TSS, MOH)</li></ul><p class="k">S$75–82k income and S$45–52k profit per car a year</p></div>
+</div>
+</div></section>
+<section class="scene ap cob noride" id="alt" aria-label="Alternatives explored"><div class="s169">
+<h2 class="at">Alternatives we <span>explored</span></h2>
+<div class="steps"><div class="st"><i>1</i><small>Nov</small><b>One car, many lives</b><p>Polestar owns cars that Grab, Gojek and taxi firms run; every part gets a second life</p><em>Why only rent cars to others?</em></div><div class="st"><i>2</i><small>Early Dec</small><b>One car, two lives</b><p>Polestar runs its own Care and Ride company</p><em>Too big a portfolio: focus on one</em></div><div class="st"><i>3</i><small>4–5 Dec</small><b>Ride with Care, as a taxi</b><p>Care first, with its own taxi licence</p><em>A taxi licence needs 800 taxis; where is the WHY?</em></div><div class="st now"><i>4</i><small>8–10 Dec</small><b>Private-hire Care fleet</b><p>Polestar's own reason; booked trips only; grows with Care demand</p><em>Today’s model</em></div></div>
+<div class="also"><b>Also weighed:</b> letting Strides (London Taxi) run the pilot for us. We chose Polestar's own company, so Polestar keeps the riders, the data and the hospital contracts.</div>
+</div></section>
+<section class="scene ap crm noride" id="eval" aria-label="Evaluation"><div class="s169">
+<h2 class="at">Evaluation: <span>does it hold?</span></h2>
+<table class="tt ev"><thead><tr><th></th><th>Social</th><th>Environmental</th><th>Economic</th></tr></thead><tbody><tr><td class="r">Desirability</td><td class="y">Most seniors want to age at home; 40% of over-75s live alone or with another senior</td><td class="y">All-electric rides where only 3.1% of ride cars are electric</td><td class="y">S$46 a clinic round trip, against S$65–70 (GrabAssist Plus) and S$100–175 (MET)</td></tr><tr><td class="r">Feasibility</td><td class="m">Drivers must be trained (S$5k per car) and stop at 75; we recruit older workers</td><td class="m">Singapore's power is still mostly gas; year-10 recycling not yet tested</td><td class="y">No 800-car licence; Geely platform (LEVC), CaoCao know-how and Wearnes servicing</td></tr><tr><td class="r">Viability</td><td class="y">About 1,500 jobs with a guaranteed minimum income</td><td class="m">Year-10 take-back by choice, not law, so Polestar must commit to it</td><td class="m">Each car pays back in about 5 years; break-even 2041 with subsidy and contracts, 2044 without</td></tr></tbody></table>
+
+</div></section>
+<section class="scene ap cob noride" id="fin" aria-label="Finance"><div class="s169">
+<h2 class="at">Is it <span>viable?</span></h2>
+<div class="fin"><div class="kp">
+<div><b>S$247k</b>per Care car, with COE, ARF, excise and GST</div>
+<div><b>S$45–52k</b>profit per car a year</div>
+<div><b>~5 years</b>for each car to pay itself back, within its 10-year COE</div>
+<div><b>S$88–90M</b>peak funding, in 2032</div>
+</div><div class="chw"><p class="cap">Polestar's cumulative cash, S$ million</p><svg class="fch" viewBox="0 0 620 300" role="img" aria-label="Polestar's cumulative cash, 2027 to 2050: break-even in 2041 with a Care trip subsidy, 2044 without"><line x1="60" x2="590" y1="270.0" y2="270.0" class="g"/><text x="52" y="274.0" text-anchor="end">-100</text><line x1="60" x2="590" y1="225.4" y2="225.4" class="g"/><text x="52" y="229.4" text-anchor="end">-50</text><line x1="60" x2="590" y1="180.7" y2="180.7" class="g0"/><text x="52" y="184.7" text-anchor="end">+0</text><line x1="60" x2="590" y1="136.1" y2="136.1" class="g"/><text x="52" y="140.1" text-anchor="end">+50</text><line x1="60" x2="590" y1="91.4" y2="91.4" class="g"/><text x="52" y="95.4" text-anchor="end">+100</text><line x1="60" x2="590" y1="46.8" y2="46.8" class="g"/><text x="52" y="50.8" text-anchor="end">+150</text><text x="60.0" y="288" text-anchor="middle">2027</text><text x="129.1" y="288" text-anchor="middle">2030</text><text x="244.3" y="288" text-anchor="middle">2035</text><text x="359.6" y="288" text-anchor="middle">2040</text><text x="474.8" y="288" text-anchor="middle">2045</text><text x="590.0" y="288" text-anchor="middle">2050</text>
+<polyline class="lb" points="60.0,194.6 83.0,201.2 106.1,232.0 129.1,238.2 152.2,251.7 175.2,261.1 198.3,257.1 221.3,251.2 244.3,243.2 267.4,232.1 290.4,219.3 313.5,204.6 336.5,221.2 359.6,213.9 382.6,207.9 405.7,201.8 428.7,184.6 451.7,167.5 474.8,150.4 497.8,132.0 520.9,113.6 543.9,95.1 567.0,109.7 590.0,102.3"/><polyline class="ls" points="60.0,194.6 83.0,201.2 106.1,232.0 129.1,238.2 152.2,251.1 175.2,259.0 198.3,252.6 221.3,243.8 244.3,232.8 267.4,218.4 290.4,201.9 313.5,183.4 336.5,196.0 359.6,184.5 382.6,174.0 405.7,163.6 428.7,142.1 451.7,120.7 474.8,99.3 497.8,76.6 520.9,53.8 543.9,31.1 567.0,41.4 590.0,29.6"/>
+<circle cx="382.6" cy="174.0" r="6" class="ds"/><text x="376.6" y="160.0" text-anchor="end" class="ts">2041</text>
+<circle cx="451.7" cy="167.5" r="6" class="db"/><text x="461.7" y="189.5" class="tb">2044</text>
+<text x="336.5" y="241.2" text-anchor="middle" class="tn">year-10 car renewal</text></svg><p class="lg"><i class="s"></i>With a Care trip subsidy and partner contracts &nbsp; <i class="b"></i>Subsidies as today</p></div></div>
+
+</div></section>
+<section class="scene ap crm noride" id="impact" aria-label="Impact"><div class="s169">
+<p class="eb dk">Impact statement</p>
+<div class="ifb"><span class="kw">If</span><p>Polestar runs about <b>770 accessible, all-electric Care cars</b> in Singapore by 2040,</p></div>
+<div class="ifb"><span class="kw">Then</span><div class="i3"><div class="s"><b>Social</b><span>~6,000</span>Care trips a day: older and disabled people leave home on their own</div><div class="e"><b>Environmental</b><span>100%</span>electric, and every car reused or recycled at year 10</div><div class="c"><b>Economic</b><span>~1,500</span>fair jobs, and break-even around 2041</div></div></div>
+<div class="ifb"><span class="kw">Because</span><p>one car serves everyone, and Polestar owns each car for its whole life.</p></div>
+</section>
+<section class="scene ap cob noride" id="risk" aria-label="Risks"><div class="s169">
+<h2 class="at">Risks and <span>our answers</span></h2>
+<div class="rk"><div><b>COE prices rise</b><p>The biggest cost; contracts and fares are reviewed each year, and the fleet grows only with demand</p></div><div><b>Fewer Care trips than planned</b><p>The 2030 review: the pilot must reach 8 Care trips per car a day before more cars are bought</p></div><div><b>Grab copies the service</b><p>Grab can copy the app, not the car or trained drivers; Grab becomes a booking channel</p></div><div><b>Another pandemic</b><p>Care trips are essential travel; as LTA allowed in 2020, cars can bring medicine and groceries</p></div><div><b>Not enough drivers</b><p>Drivers stop at 75; we recruit older workers and retrain Ride drivers for Care</p></div><div><b>One wheelchair per car</b><p>Two friends in wheelchairs get two cars at the same time; a larger van is tested after the pilot</p></div></div>
+</div></section>
+<section class="scene ap crm noride" id="nextsteps" aria-label="Next steps"><div class="s169">
+<h2 class="at">Next <span>steps</span></h2>
+<div class="tls"><div class="tl"><b>2027</b><em>Set up</em><p>Board decision; Polestar Care &amp; Ride company in Singapore; develop the Care car with LEVC</p></div><div class="tl"><b>2029</b><em>Pilot</em><p>100–200 cars, Care first; hotline; first hospital and eldercare contracts</p></div><div class="tl"><b>2030</b><em>Review</em><p>Go on only if each car reaches 8 Care trips a day and contracts are signed</p></div><div class="tl"><b>2032</b><em>Grow</em><p>About 400 Care cars; also bookable on Grab and Gojek</p></div><div class="tl"><b>2039</b><em>Year 10</em><p>The first cars come back: refurbish and resell, or recycle close to home</p></div><div class="tl"><b>2040</b><em>Vision</em><p>About 770 Care cars; the model is ready for other Asian cities</p></div></div>
+<div class="first"><b>First 12 months:</b><ol><li>Polestar board decision</li><li>Talk to LTA, MOH and AIC, and register for SG Enable's Taxi Subsidy Scheme</li><li>Sign letters of intent with two hospitals and an eldercare operator</li><li>Start the Care car with LEVC</li><li>Design driver training with care partners</li></ol></div>
+</div></section>
+
+<style>
+.ap{padding:0;align-items:center}
+.ap.cob{background:#3D4FC1;color:#FBF8EC}.ap.crm{background:#FBF8EC;color:#1B1B2F}
+.ap .s169{justify-content:center}
+.ap .at{font:700 3.6cqw/1.05 'Space Grotesk',Arial,sans-serif;margin:0 0 2cqw}
+.ap .at span{background:#F6EB4F;color:#1B1B2F;padding:0 .15em;border-radius:.6cqw}
+.ap .at.xl{font-size:6cqw;margin-top:6cqw}
+.ap .eb{font:700 1.2cqw Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#F6EB4F;margin:0 0 .8cqw}
+.ap .eb.dk{color:#3D4FC1}
+.ap .fn{font:500 1.05cqw/1.4 Inter,Arial,sans-serif;opacity:.8;margin:1.4cqw 0 0}
+.ap.play .s169>*{animation:rise .6s ease-out both}
+.ap.play .s169>*:nth-child(2){animation-delay:.12s}.ap.play .s169>*:nth-child(3){animation-delay:.24s}.ap.play .s169>*:nth-child(4){animation-delay:.36s}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw;margin-bottom:2.2cqw}
+.facts div{background:rgba(27,27,47,.35);border-radius:1.2cqw;padding:1.2cqw 1.4cqw;font:600 1.6cqw/1.3 'Space Grotesk',Arial,sans-serif}
+.facts b{display:block;font:700 1cqw Inter,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#F6EB4F;margin-bottom:.4cqw}
+.agenda{columns:2;column-gap:4cqw;margin:1cqw 0 0;padding-left:3cqw;font:500 2.2cqw/1.8 Inter,Arial,sans-serif}
+.agenda li::marker{color:#F6EB4F;font-weight:700}
+.tt{width:100%;border-collapse:separate;border-spacing:.5cqw .35cqw;font:500 1.15cqw/1.3 Inter,Arial,sans-serif}
+.tt th{font:700 1.4cqw 'Space Grotesk',Arial,sans-serif;text-align:left;padding:.3cqw .8cqw;vertical-align:bottom}
+.tt th small{display:block;font:500 .95cqw Inter,Arial,sans-serif;opacity:.7}
+.tt td{background:#fff;border-radius:.7cqw;padding:.55cqw .9cqw;vertical-align:top}
+.tt td.r{background:none;font-weight:700;color:#3D4FC1;padding-left:0;width:13%}
+.tt.dk td{background:rgba(27,27,47,.4)}.tt.dk td.r{color:#8ED1F2;width:15%}
+.tt td:last-child:not(.r){background:#F6EB4F;color:#1B1B2F}
+.tt.dk td:last-child{background:#F6EB4F;color:#1B1B2F}
+.tt.ev td:last-child{background:#fff}.tt.ev td{font-size:1.25cqw;padding:.9cqw 1cqw}
+.tt.ev td.y::before{content:'✓ ';color:#3A9E3E;font-weight:800}.tt.ev td.m::before{content:'~ ';color:#C98A00;font-weight:800}
+.tt.ev td.y{background:#E7F3E4}.tt.ev td.m{background:#FFF6C9}
+.sdgs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw}
+.sdg{display:flex;gap:1cqw;background:rgba(27,27,47,.35);border-radius:1.2cqw;padding:1.1cqw}
+.sdg i{flex:none;width:4.4cqw;height:4.4cqw;border-radius:.8cqw;display:grid;place-items:center;font:700 2.2cqw 'Space Grotesk',Arial,sans-serif;font-style:normal;color:#fff}
+.sdg b{display:block;font:700 1.45cqw/1.15 'Space Grotesk',Arial,sans-serif;margin-bottom:.35cqw}
+.sdg p{margin:0;font:500 1.15cqw/1.35 Inter,Arial,sans-serif}
+.vis{display:grid;grid-template-columns:1fr 1.4fr;gap:1.6cqw;margin-bottom:2cqw}
+.vy{background:#fff;border-radius:1.4cqw;padding:1.6cqw 1.8cqw}
+.vy b{font:700 3cqw 'Space Grotesk',Arial,sans-serif;color:#3D4FC1}
+.vy p{margin:.6cqw 0 0;font:500 1.5cqw/1.4 Inter,Arial,sans-serif}
+.vy.big{background:#3D4FC1;color:#FBF8EC}.vy.big b{color:#F6EB4F}.vy.big p{font:600 1.85cqw/1.35 'Space Grotesk',Arial,sans-serif}
+.why3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw}
+.why3 div{border-top:.4cqw solid #3D4FC1;padding-top:.8cqw;font:500 1.3cqw/1.35 Inter,Arial,sans-serif}
+.why3 b{display:block;font:700 1.8cqw 'Space Grotesk',Arial,sans-serif}
+.v3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4cqw}
+.v3>div{background:#fff;border-radius:1.4cqw;padding:1.4cqw 1.6cqw;border-top:.6cqw solid #3D4FC1}
+.v3>div:nth-child(2){border-top-color:#8ED1F2}.v3>div:nth-child(3){border-top-color:#F6EB4F}
+.v3 b{font:700 2.2cqw 'Space Grotesk',Arial,sans-serif}
+.v3 ul{margin:.8cqw 0 0;padding-left:1.4cqw;font:500 1.3cqw/1.4 Inter,Arial,sans-serif}.v3 li{margin-bottom:.5cqw}
+.v3 .k{margin:1cqw 0 0;background:#3D4FC1;color:#FBF8EC;border-radius:.8cqw;padding:.7cqw .9cqw;font:700 1.25cqw/1.3 'Space Grotesk',Arial,sans-serif}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2cqw}
+.st{background:rgba(27,27,47,.35);border-radius:1.2cqw;padding:1.2cqw 1.3cqw;position:relative}
+.st i{display:grid;place-items:center;width:2.6cqw;height:2.6cqw;border-radius:50%;background:#FBF8EC;color:#3D4FC1;font:700 1.4cqw 'Space Grotesk',Arial,sans-serif;font-style:normal}
+.st small{display:block;margin-top:.6cqw;font:700 1cqw Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8ED1F2}
+.st b{display:block;font:700 1.6cqw/1.15 'Space Grotesk',Arial,sans-serif;margin:.3cqw 0 .5cqw}
+.st p{margin:0 0 .8cqw;font:500 1.15cqw/1.35 Inter,Arial,sans-serif}
+.st em{display:block;font:600 1.1cqw/1.3 Inter,Arial,sans-serif;font-style:normal;border-top:1px solid rgba(251,248,236,.35);padding-top:.6cqw;color:#F2A7C3}
+.st em::before{content:'Changed by: ';color:#FBF8EC;opacity:.7}
+.st.now{background:#F6EB4F;color:#1B1B2F}.st.now i{background:#3D4FC1;color:#fff}.st.now small{color:#3D4FC1}.st.now em{color:#1B1B2F;border-color:rgba(27,27,47,.3)}.st.now em::before{content:''}
+.also{margin-top:1.6cqw;background:rgba(27,27,47,.35);border-radius:1cqw;padding:1cqw 1.3cqw;font:500 1.25cqw/1.4 Inter,Arial,sans-serif}
+.also b{color:#F6EB4F}
+.fin{display:grid;grid-template-columns:1fr 1.5fr;gap:2cqw;align-items:start}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:1cqw}
+.kp div{background:rgba(27,27,47,.35);border-radius:1.1cqw;padding:1cqw 1.1cqw;font:500 1.1cqw/1.3 Inter,Arial,sans-serif}
+.kp b{display:block;font:700 2.3cqw 'Space Grotesk',Arial,sans-serif;color:#F6EB4F;margin-bottom:.2cqw}
+.chw{background:rgba(27,27,47,.35);border-radius:1.2cqw;padding:1cqw 1.2cqw}
+.chw .cap{margin:0;font:700 1.1cqw Inter,Arial,sans-serif;color:#8ED1F2}
+.fch{width:100%;height:auto;display:block}
+.fch text{font:500 12px Inter,Arial,sans-serif;fill:#FBF8EC;opacity:.85}
+.fch line{stroke:rgba(251,248,236,.18)}.fch line.g0{stroke:#FBF8EC;stroke-width:1.5;opacity:.7}
+.fch polyline{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.fch .ls{stroke:#F6EB4F}.fch .lb{stroke:#8ED1F2;stroke-dasharray:8 6}
+.fch .ds{fill:#F6EB4F}.fch .db{fill:#8ED1F2}
+.fch .ts{fill:#F6EB4F;opacity:1;font-weight:700;font-size:15px}.fch .tb{fill:#8ED1F2;opacity:1;font-weight:700;font-size:15px}.fch .tn{font-size:11px;opacity:.7}
+.ap.play .fch polyline{stroke-dasharray:2000;animation:draw 2.2s ease-out both}.ap.play .fch .lb{animation-delay:.4s}
+@keyframes draw{from{stroke-dashoffset:2000}to{stroke-dashoffset:0}}
+.ap.play .fch .lb{animation-name:drawb}@keyframes drawb{from{stroke-dashoffset:2000;opacity:0}to{stroke-dashoffset:0;opacity:1}}
+.lg{margin:.4cqw 0 0;font:500 1cqw Inter,Arial,sans-serif}
+.lg i{display:inline-block;width:2cqw;height:.4cqw;border-radius:.2cqw;vertical-align:middle;margin-right:.4cqw}.lg i.s{background:#F6EB4F}.lg i.b{background:#8ED1F2}
+.stmt{font:500 2.35cqw/1.4 'Space Grotesk',Arial,sans-serif;margin:0 0 2.4cqw;max-width:82cqw}
+.stmt b{background:#F6EB4F;padding:0 .2em;border-radius:.4cqw}
+.i3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4cqw}
+.i3 div{border-radius:1.4cqw;padding:1.4cqw 1.6cqw;font:500 1.35cqw/1.35 Inter,Arial,sans-serif;color:#FBF8EC}
+.i3 .s{background:#3D4FC1}.i3 .e{background:#3A9E3E}.i3 .c{background:#1B1B2F}
+.i3 b{display:block;font:700 1cqw Inter,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.i3 span{display:block;font:700 3.4cqw 'Space Grotesk',Arial,sans-serif;color:#F6EB4F;margin:.3cqw 0}
+.rk{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw}
+.rk div{background:rgba(27,27,47,.35);border-radius:1.2cqw;padding:1.3cqw 1.4cqw;border-left:.5cqw solid #F6EB4F}
+.rk b{display:block;font:700 1.65cqw/1.2 'Space Grotesk',Arial,sans-serif;margin-bottom:.5cqw}
+.rk p{margin:0;font:500 1.25cqw/1.4 Inter,Arial,sans-serif}
+.tls{display:grid;grid-template-columns:repeat(6,1fr);gap:.8cqw;position:relative;margin-bottom:1.8cqw}
+.tl{background:#fff;border-radius:1.1cqw;padding:1cqw 1.1cqw;border-top:.5cqw solid #3D4FC1}
+.tl:nth-child(3){border-top-color:#EF7B5B}.tl:nth-child(5){border-top-color:#3A9E3E}.tl:nth-child(6){background:#3D4FC1;color:#FBF8EC;border-top-color:#F6EB4F}
+.tl b{display:block;font:700 2.1cqw 'Space Grotesk',Arial,sans-serif}
+.tl em{display:block;font:700 1.15cqw Inter,Arial,sans-serif;font-style:normal;color:#3D4FC1;text-transform:uppercase;letter-spacing:.06em;margin:.2cqw 0 .4cqw}
+.tl:nth-child(6) em{color:#F6EB4F}
+.tl p{margin:0;font:500 1.1cqw/1.35 Inter,Arial,sans-serif}
+.first{background:#F6EB4F;border-radius:1.2cqw;padding:1.2cqw 1.6cqw;font:500 1.3cqw/1.4 Inter,Arial,sans-serif}
+.first b{font:700 1.5cqw 'Space Grotesk',Arial,sans-serif}
+.first ol{margin:.5cqw 0 0;padding-left:1.8cqw;columns:2;column-gap:3cqw}
+.fcs{display:grid;grid-template-columns:repeat(4,1fr);gap:.9cqw}
+.fc{border-radius:1cqw;padding:.9cqw 1.1cqw;background:rgba(27,27,47,.4)}
+.fc b{display:block;font:700 1.3cqw/1.15 'Space Grotesk',Arial,sans-serif;margin-bottom:.35cqw}
+.fc p{margin:0;font:500 1.1cqw/1.35 Inter,Arial,sans-serif}
+.fc.soc{background:#5B3FA0}.fc.env{background:#2E6B4A}.fc.eco{background:rgba(27,27,47,.45)}
+.lgd{display:inline-block;width:1cqw;height:1cqw;border-radius:.2cqw;vertical-align:middle;margin-right:.3cqw}.lgd.soc{background:#5B3FA0}.lgd.env{background:#2E6B4A}.lgd.eco{background:rgba(27,27,47,.6)}
+.fbl{align-self:flex-start;margin-top:1.2cqw;background:#F6EB4F;color:#1B1B2F;font:700 1.4cqw Inter,Arial,sans-serif;padding:.8cqw 1.4cqw;border-radius:999px;text-decoration:none}.fbl:hover{background:#fff}
+.ifb{display:grid;grid-template-columns:10cqw 1fr;gap:1.4cqw;align-items:start;margin-bottom:1.4cqw}.ifb .kw{background:#3D4FC1;color:#F6EB4F;font:700 1.8cqw Space Grotesk,Arial,sans-serif;border-radius:.8cqw;padding:.6cqw 0;text-align:center}.ifb>p{margin:.3cqw 0 0;font:500 2.1cqw/1.35 Space Grotesk,Arial,sans-serif}.ifb>p b{background:#F6EB4F;padding:0 .2em;border-radius:.4cqw}
+.tq{font:700 2.4cqw 'Space Grotesk',Arial,sans-serif;color:#F6EB4F;margin:1cqw 0 0}
+</style>
+
+</main>
+<style>
+.nav{position:fixed;right:clamp(12px,2vw,32px);bottom:clamp(12px,2vw,28px);display:flex;gap:8px;z-index:5}
+.nav button{min-height:44px;min-width:44px;padding:0 18px;border-radius:999px;border:2px solid var(--navy);background:var(--paper);color:var(--navy);font:600 15px Inter,Arial,sans-serif;cursor:pointer}
+.nav button:focus-visible{outline:3px solid var(--bronze);outline-offset:2px}
+.nav .main{background:var(--navy);color:var(--paper)}
+</style>
+<style>
+#ride{position:fixed;left:clamp(12px,2vw,32px);bottom:4px;width:calc(100vw - clamp(12px,2vw,32px) - 560px);max-width:1100px;pointer-events:none;z-index:4;transition:opacity .4s}
+#ride svg{display:block;width:100%;height:auto;max-height:96px}
+body[data-ill="off"] #ride{opacity:0}
+.pv{display:none}
+body:not([data-scene]) .pv.need,body[data-scene="need"] .pv.need,body[data-scene="offer"] .pv.offer,body[data-scene="how"] .pv.how,body[data-scene="win"] .pv.win,body[data-scene="gap"] .pv.gap,body[data-scene="price"] .pv.offer,body[data-scene="sdg"] .pv.need{display:inline}
+body[data-scene="offer"]{--cc:#3D4FC1;--cw:#F6EB4F}
+body[data-scene="how"]{--cc:#F6EB4F;--cw:#1B1B2F}
+body[data-scene="win"]{--cc:#3A9E3E;--cw:#F6EB4F}
+body[data-scene="gap"]{--cc:#EF7B5B;--cw:#1B1B2F}
+body[data-scene="sdg"]{--cc:#8ED1F2;--cw:#1B1B2F}
+
+.s169{width:min(100vw,calc((100vh - 104px) * 1.7778));margin-bottom:96px}
+.rcar{animation:drive 14s linear infinite}
+.gma{animation:board 14s linear infinite}
+.ramp{opacity:0;animation:ramp 14s linear infinite}
+.heart{opacity:0;transform-box:fill-box;transform-origin:center;animation:heart 14s ease-out infinite}
+@keyframes drive{0%{transform:translateX(-130px)}28%{transform:translateX(486px);animation-timing-function:ease-in}50%{transform:translateX(486px)}100%{transform:translateX(840px)}}
+@keyframes board{0%,30%{opacity:1;transform:none}40%{opacity:0;transform:translateX(-14px)}96%{opacity:0;transform:none}100%{opacity:1}}
+@keyframes ramp{0%,29%{opacity:0}31%,46%{opacity:1}48%,100%{opacity:0}}
+@keyframes heart{0%,40%{opacity:0;transform:translateY(6px) scale(.4)}44%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.rcar,.gma,.ramp,.heart{animation:none}.rcar{transform:translateX(486px)}}
+</style><div id="ride" aria-hidden="true"><svg viewBox="0 0 720 60">
+<line x1="0" y1="55" x2="720" y2="55" stroke="#1B1B2F" stroke-opacity=".3" stroke-width="3" stroke-dasharray="14 10"/>
+<g class="gma"><g class="pv need"><circle cx="612" cy="17" r="6" fill="#B07A52"/><path d="M606 12 q6 -8 12 0" fill="#D9D9D9"/><path d="M606 24 h12 l2 22 h-16 z" fill="#EF7B5B"/><path d="M609 46 v8 M615 46 v8" stroke="#1B1B2F" stroke-width="3"/><path d="M623 28 l4 26" stroke="#6B4A2E" stroke-width="2.5" stroke-linecap="round"/></g><g class="pv offer"><circle cx="612" cy="16" r="6" fill="#E8B58F"/><path d="M606 11 q6 -7 12 0" fill="#D9D9D9"/><path d="M606 23 h11 v15 h-11z" fill="#3A9E3E"/><path d="M606 38 h16 v6" stroke="#1B1B2F" stroke-width="3" fill="none"/><path d="M622 44 l4 8" stroke="#1B1B2F" stroke-width="3"/><circle cx="610" cy="46" r="9" fill="none" stroke="#1B1B2F" stroke-width="3"/><circle cx="626" cy="52" r="3" fill="#1B1B2F"/><path d="M603 24 v16" stroke="#1B1B2F" stroke-width="3"/></g><g class="pv how"><circle cx="606" cy="17" r="6" fill="#B07A52"/><path d="M600 12 q6 -8 12 0" fill="#D9D9D9"/><path d="M600 24 h12 l2 22 h-16z" fill="#B5651D"/><path d="M603 46 v8 M609 46 v8" stroke="#1B1B2F" stroke-width="3"/><path d="M614 30 h14 M616 30 v24 M627 30 v24 M616 42 h11" stroke="#FBF8EC" stroke-width="2.5" fill="none"/><path d="M612 28 l4 2" stroke="#B07A52" stroke-width="3"/></g><g class="pv win"><circle cx="596" cy="15" r="6" fill="#8A5A3B"/><path d="M590 22 h12 v18 h-12z" fill="#3D4FC1"/><path d="M592 40 v14 M600 40 v14" stroke="#1B1B2F" stroke-width="3"/><path d="M602 28 l10 4" stroke="#8A5A3B" stroke-width="3"/><circle cx="618" cy="18" r="6" fill="#E8B58F"/><path d="M612 13 q6 -7 12 0" fill="#BDBDBD"/><path d="M612 25 h12 l1 20 h-14z" fill="#EF7B5B"/><path d="M614 45 v9 M621 45 v9" stroke="#1B1B2F" stroke-width="3"/><path d="M628 30 l3 24" stroke="#6B4A2E" stroke-width="2.5" stroke-linecap="round"/></g><g class="pv gap"><circle cx="600" cy="14" r="6" fill="#5C3A21"/><path d="M594 9 q6 -8 12 0" fill="#1B1B2F"/><path d="M594 21 h12 l2 22 h-16z" fill="#F6EB4F"/><path d="M597 43 v11 M604 43 v11" stroke="#1B1B2F" stroke-width="3"/><path d="M606 28 l12 6" stroke="#5C3A21" stroke-width="3"/><path d="M616 34 h22 a11 11 0 0 1 -22 0z" fill="#8ED1F2"/><path d="M638 34 a11 11 0 0 0 -11 -11 v11z" fill="#3D4FC1"/><circle cx="620" cy="52" r="3.5" fill="#1B1B2F"/><circle cx="636" cy="52" r="3.5" fill="#1B1B2F"/><path d="M616 34 l-2 -6" stroke="#1B1B2F" stroke-width="2.5"/></g></g>
+<g class="rcar"><path d="M10 50 L-14 55" stroke="#3D4FC1" stroke-width="3" class="ramp"/><rect x="0" y="24" width="96" height="26" rx="9" style="fill:var(--cc,#1B1B2F)"/><path d="M10 24 Q18 6 40 6 L80 6 Q92 7 94 20 L94 24 Z" style="fill:var(--cc,#1B1B2F)"/><rect x="44" y="10" width="20" height="12" rx="3" style="fill:var(--cw,#F6EB4F)"/><rect x="68" y="10" width="20" height="12" rx="3" style="fill:var(--cw,#F6EB4F)"/><rect x="14" y="12" width="24" height="34" rx="3" fill="#2A2F6E"/><rect x="50" y="30" width="34" height="10" rx="5" style="fill:var(--cw,#F6EB4F)"/><circle cx="24" cy="51" r="8" fill="#12121F"/><circle cx="24" cy="51" r="3.5" fill="#3D4FC1"/><circle cx="78" cy="51" r="8" fill="#12121F"/><circle cx="78" cy="51" r="3.5" fill="#3D4FC1"/></g>
+<path class="heart" d="M560 14 c-4 -6 -12 -2 -8 4 l8 8 l8 -8 c4 -6 -4 -10 -8 -4z" fill="#EF7B5B"/>
+</svg></div><nav class="nav" aria-label="Scenes"><button id="bnotes" type="button" title="Speaker notes (N)">Notes</button><button id="bfs" type="button" title="Full screen (F)">Full screen</button><button id="prev" aria-label="Previous scene">‹ Back</button><button id="replay">Replay</button><button id="next" class="main" aria-label="Next scene">Next ›</button></nav>
+<script>
+{
+const deck=document.getElementById('deck'),scenes=[...document.querySelectorAll('.scene')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let anims=[];
+const A=(id,kf,o)=>{const el=typeof id==='string'?document.getElementById(id):id;if(!el)return;const k=1.25;const a=el.animate(kf,{fill:'both',easing:'ease-in-out',...o,duration:o.duration*k,delay:(o.delay||0)*k});anims.push(a)};
+const walk=d=>[{transform:`translate(-${d}px,0)`,opacity:0},{transform:`translate(-${d*.9}px,0)`,opacity:1,offset:.08},{transform:`translate(-${d*.75}px,-6px)`},{transform:`translate(-${d*.5}px,0)`},{transform:`translate(-${d*.28}px,-6px)`},{transform:`translate(-${d*.1}px,0)`},{transform:'translate(0,0)'}];
+const story=()=>{anims.forEach(a=>a.cancel());anims=[];const B=2900,ids=['p1','p2','p3','p4'];
+ if(reduce){ids.forEach(i=>A(i,[{opacity:0},{opacity:0}],{duration:1}));A('cast',[{opacity:1},{opacity:1}],{duration:1});A('brand',[{opacity:1},{opacity:1}],{duration:1,fill:'forwards'});return}
+ ids.forEach((id,i)=>{const t=i*B;
+  if(i>0)A('car',[{transform:'translate(760px,0)'},{transform:'translate(0,0)'}],{duration:600,delay:t,easing:'ease-out',fill:'forwards'});
+  A(id,walk(900),{duration:1300,delay:t+(i?500:0),easing:'linear'});
+  A(id,[{transform:'translate(0,0)',opacity:1},{transform:id==='p2'?'translate(150px,-40px)':'translate(70px,0)',opacity:0}],{duration:id==='p2'?600:400,delay:t+(id==='p2'?1700:1900),fill:'forwards'});
+  A('car',[{transform:'translate(0,0)'},{transform:'translate(760px,0)'}],{duration:600,delay:t+2300,easing:'ease-in',fill:'forwards'});});
+ A('car',[{transform:'translate(760px,0)'},{transform:'translate(0,0)'}],{duration:600,delay:4*B,easing:'ease-out',fill:'forwards'});
+ A('brand',[{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'translateY(0)'}],{duration:600,delay:4*B+600,easing:'ease-out',fill:'forwards'});
+ A('cast',[{opacity:0},{opacity:1}],{duration:600,delay:4*B+900});};
+const play=s=>{s.classList.remove('play');void s.offsetWidth;s.classList.add('play');if(s.id==='team')story()};
+const cur=()=>Math.round(deck.scrollLeft/deck.clientWidth);
+const go=i=>{i=Math.max(0,Math.min(scenes.length-1,i));scenes[i].scrollIntoView({behavior:'smooth',inline:'start'})};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6)play(e.target);else if(!e.isIntersecting)e.target.classList.remove('play')}),{root:deck,threshold:[0,.6]});
+scenes.forEach(s=>io.observe(s));
+document.getElementById('next').onclick=()=>go(cur()+1);
+document.getElementById('prev').onclick=()=>go(cur()-1);
+document.getElementById('replay').onclick=()=>play(scenes[cur()]);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur()-1)}});
+}
+</script>
+<script>{const d=document.getElementById('deck');document.body.dataset.ill='off';const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6)document.body.dataset.ill=(e.target.querySelector('.s169')&&!e.target.classList.contains('noride'))?'on':'off';if(document.body.dataset.scene!==e.target.id){document.body.dataset.scene=e.target.id;const r=document.getElementById('ride');r&&r.getAnimations({subtree:true}).forEach(x=>x.currentTime=0)}}),{root:d,threshold:[.6]});document.querySelectorAll('.scene').forEach(s=>o.observe(s));}</script><style>
+#notes{position:fixed;top:clamp(10px,2vw,24px);right:clamp(10px,2vw,24px);width:min(420px,40vw);max-height:70vh;overflow:auto;background:rgba(27,27,47,.94);color:#FBF8EC;border-radius:16px;padding:16px 18px;font:500 15px/1.5 Inter,Arial,sans-serif;z-index:7;box-shadow:0 8px 30px rgba(0,0,0,.3)}
+#notes[hidden]{display:none}
+#notes h4{margin:0 0 8px;font:700 13px Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#F6EB4F;display:flex;justify-content:space-between;gap:8px;align-items:center}
+#notes h4 button{font:600 12px Inter,Arial,sans-serif;background:#F6EB4F;color:#1B1B2F;border:0;border-radius:999px;padding:4px 10px;cursor:pointer}
+#notes p{margin:0}
+</style>
+<aside id="notes" hidden aria-live="polite"><h4><span id="ntitle">Speaker notes</span><button id="npop" type="button">Open in new window</button></h4><p id="ntext"></p></aside>
+<script>{
+const N=["When you were growing up, your parents drove you everywhere. So who will drive them, 15 years from now? (Pause.) Growing old should not mean staying home. Your parents deserve to keep socialising: lunch with friends, a game of mahjong, a trip to the supermarket, or visiting the people they love\u2026 (short pause) on their own.", "Dear stakeholders: representatives of the Singapore government, and Polestar with its parent company, Geely. Meet our team. We are Group 2: I'm Joel. I'm Ashween. I'm Alif. I'm Fabiola. And I'm Dinda. (Wait for the car.) Together, we present to you: Ride with Care.", "Polestar wants a new pillar beyond selling cars, and it already believes in inclusion, but so far only in production. And it needs to grow beyond Europe, which made 78 percent of its sales in 2025. Singapore is ageing fast toward 2040, it has more than half a million point-to-point rides every day, and only 3.1 percent of private-hire cars are electric: value that no one captures yet (Yang et al., 2017). In between are the people for whom getting out is hard: older people, wheelchair users, parents with a pram.", "Our product is one accessible car for everyone: a ramp, a low flat floor, a swivel seat and locks for a wheelchair or a pram. Our service is Polestar Care: every driver is Care-trained, a real person answers the hotline, family can follow the trip, and pickups can be shared. In quiet hours the same car runs Polestar Ride. Care is co-paid by riders, government, hospitals, supermarkets, companies and communities.", "Polestar does not start from zero. Geely owns about two-thirds of Polestar, and Polestar's Singapore holding company sets up a new private-hire company. LEVC brings the platform for the Care car, CaoCao the know-how from more than 1,000 accessible cars, Polestar the brand and design, and Wearnes the servicing. We set up in 2027, pilot 100 to 200 cars in 2029, review in 2030, and grow to about 770 Care cars by 2040.", "Everyone gets somewhere. Riders get door-to-door trips at a fixed fare. Singapore keeps older people active, gets more of what LTA already asks of point-to-point transport: rides that also work for wheelchair users, and new jobs: about 1,500 drivers by 2040, plus hotline agents, depot and charging staff, and office roles in Singapore. Polestar gets a new pillar and inclusion that reaches riders: each car earns about 45 to 52 thousand Singapore dollars of profit a year, and Polestar becomes the early mover with the first all-electric ride fleet, where only about 3 percent of private-hire cars are electric today.", "Our model works on six SDGs. The core is SDG 3, health and well-being, and SDG 10, reduced inequalities: older and disabled people can get to the clinic and to their friends. Running it in Singapore adds SDG 11, inclusive cities, and SDG 8, decent work for about 1,500 drivers. And because Polestar owns an electric fleet and takes every car back at year 10, it also works on SDG 12 and 13.", "Public transport covers any trip, but not door to door. Medical transport is door to door, but only for medical trips. GrabAssist Plus has wheelchair vans only from hospitals, and its drivers take a one-hour course. Polestar Care is the only option that ticks every box. And Grab can be a channel, not only a rival: Care can serve Grab's wheelchair bookings.", "Here is the same trip, to the clinic and back, 8 km each way, for a wheelchair user, in money and in time. Public transport costs about two dollars with a senior card, but takes 30 minutes to an hour each way, with walking, waiting and transfers and only works if you can walk and transfer. A medical escort service charges about 80 dollars for the wheelchair van both ways, 20 more for door to door, and 75 more if an escort stays with you for the minimum three hours: 100 to 175 dollars, booked two to five days ahead. GrabAssist Plus costs about 32 dollars each way for 8 kilometres, only from hospitals, plus 3 dollars for every 5 minutes of waiting, so about 65 to 70 dollars. Polestar Care costs 23 dollars each way including the Care fee, so 46 dollars, for any trip, booked the same day, and you stay in your wheelchair.", "Your parents drove you everywhere. Now it is our turn. For Polestar and Geely, inclusion can reach the road, not only the factory. For the government, everyday trips can count as care too. For hospitals, supermarkets and communities, the first Care rides could start at your door. There is a seat for everyone. Thank you.", "Now, behind the pitch: we walk you through the context and trends, Polestar's vision, our Flourishing Business Canvas, how the business creates, delivers and captures value, the alternatives we explored, our evaluation, the finance, the impact, the risks and our next steps.", "This is where Singapore is today and where the trends point by 2040. It is ageing fast: over 29 percent of people will be 65 or older. The number of seniors living alone doubled in ten years. Car numbers are frozen, so the city relies on more than half a million point-to-point rides a day, and LTA already asks ride-hail to serve wheelchair users. Only 3.1 percent of private-hire cars are electric. And Polestar sells 78 percent of its cars in Europe and needs a new pillar and growth in Asia.", "Our vision for Polestar. By 2030 Polestar runs Singapore's first all-electric Care fleet, and the pilot has been reviewed. By 2040 Polestar moves everyone, not only people who can drive: about 770 accessible electric Care cars, every car taken back at year 10, and a model ready for other Asian cities. This gives Polestar a new pillar, inclusion that reaches riders, and growth in Asia.", "This is our Flourishing Business Canvas for 2040. Singapore is a super-aged city, and the government has become a partner in Care. The value we create is older riders who stay active in their community, with families and hospitals sharing the care. We also name the value we might destroy: driverless cars will cut Ride jobs, so Ride drivers are retrained for Care. Polestar stays responsible for every car until its next owner or recycler, and by 2040 the first cars are refurbished and resold or recycled close to home.", "How the business creates, delivers and captures value. It creates value with the Care car on LEVC's accessible platform, trained drivers and a human hotline. It delivers through booked private-hire trips, Care first and Ride in the quiet hours. And it captures value through fixed fares, a 50 percent share that also pays for the car, and partner contracts of 15 thousand dollars per car a year. Each car brings Polestar about 75 to 82 thousand dollars a year, or 45 to 52 thousand in profit.", "Before this model we explored three others. Our first idea was One car, many lives: Polestar would only supply cars to Grab, Gojek and taxi firms, but then Polestar owns neither the service nor the riders. Next we tried our own company with two services, which was too big. Then Ride with Care as a taxi company, but a taxi licence needs 800 taxis. Today's model is a private-hire Care fleet that grows only with Care demand. We also weighed letting Strides run the pilot, and chose Polestar's own company.", "We evaluated the model on desirability, feasibility and viability, each from a social, environmental and economic view, against the Future-Fit break-even goals and Ebbesson's common ground for future mobility. It is clearly desirable: seniors want to age at home, the fleet is all-electric, and Care costs less than the other wheelchair options. The gaps are honest ones: drivers must be trained, Singapore's power is still mostly gas, the take-back at year 10 is by choice, and the business needs the subsidy and partner contracts to break even around 2041.", "Is it viable? One Care car costs about 247 thousand Singapore dollars, most of it the COE and taxes. Each car makes 45 to 52 thousand dollars of profit a year and pays itself back in about five years, well within its 10-year COE. The business needs up to about 90 million dollars by 2032 while the fleet grows. It breaks even in 2041 with a Care trip subsidy and partner contracts, or 2044 without. The dip in 2039 is the first cars being replaced. And the pilot is reviewed in 2030 before Polestar grows the fleet.", "Our impact statement. If Polestar runs about 770 accessible, all-electric Care cars in Singapore by 2040, then older and disabled people can leave home on their own, about 1,500 people find fair work, and every car is reused or recycled at year 10, because one car serves everyone and Polestar owns each car for its whole life. That is about 6,000 Care trips a day, a fully electric fleet, and break-even around 2041.", "The main risks and our answers. COE prices are the biggest cost, so the fleet grows only with demand. If there are fewer Care trips than planned, the 2030 review stops the growth. Grab can copy the app, but not the car or the trained drivers, so Grab becomes a channel. In a pandemic, Care trips are essential travel, and as in 2020 the cars can deliver medicine and groceries. Drivers must stop at 75, so we recruit older workers and retrain Ride drivers. And a car takes one wheelchair, so two friends get two cars.", "Our next steps. In 2027 Polestar sets up the company and starts the Care car with LEVC. In 2029 the pilot starts with 100 to 200 cars. In 2030 we review it: we only grow if each car reaches 8 Care trips a day and the contracts are signed. By 2032 there are about 400 Care cars, also on Grab and Gojek. In 2039 the first cars come back at year 10, and by 2040 there are about 770 Care cars. In the first 12 months: the board decision, talks with LTA, MOH and AIC, letters of intent with hospitals, the Care car with LEVC, and the driver training."];
+const T=["Hook", "Team", "Need", "What we offer", "How Polestar does it", "Everyone gets somewhere", "SDGs", "The gap nobody fills", "Price", "Closing", "Behind the pitch", "Context and trends", "Polestar's vision", "Flourishing Business Canvas", "Create, deliver, capture", "Alternatives explored", "Evaluation", "Finance", "Impact", "Risks", "Next steps"];
+const deck=document.getElementById('deck'),box=document.getElementById('notes'),tx=document.getElementById('ntext'),tt=document.getElementById('ntitle');let pop=null;
+const idx=()=>Math.round(deck.scrollLeft/deck.clientWidth);
+const render=()=>{const i=Math.max(0,Math.min(N.length-1,idx()));tt.textContent=`Notes ${i+1}/${N.length} · ${T[i]}`;tx.textContent=N[i];
+ if(pop&&!pop.closed){pop.document.getElementById('t').textContent=`${i+1}/${N.length} · ${T[i]}`;pop.document.getElementById('n').textContent=N[i];pop.document.getElementById('x').textContent=i+1<N.length?'Next: '+T[i+1]:'Last slide';}};
+let tm;deck.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(render,120)});
+const toggleNotes=()=>{box.hidden=!box.hidden;render()};
+const fs=()=>{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()};
+document.getElementById('npop').onclick=()=>{pop=window.open('','rwcnotes','width=560,height=420');if(!pop)return;pop.document.write('<title>Speaker notes</title><body style="font:20px/1.5 Inter,Arial,sans-serif;background:#1B1B2F;color:#FBF8EC;padding:24px"><div id="t" style="color:#F6EB4F;font-weight:700;margin-bottom:10px"></div><div id="n"></div><div id="x" style="margin-top:16px;opacity:.7;font-size:16px"></div></body>');pop.document.close();render()};
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea'))return;if(e.key==='n'||e.key==='N'){e.preventDefault();toggleNotes()}if(e.key==='f'||e.key==='F'){e.preventDefault();fs()}});
+document.getElementById('bnotes').onclick=toggleNotes;document.getElementById('bfs').onclick=fs;
+document.addEventListener('fullscreenchange',()=>{document.getElementById('bfs').textContent=document.fullscreenElement?'Exit full screen':'Full screen'});
+render();}</script></body></html>
